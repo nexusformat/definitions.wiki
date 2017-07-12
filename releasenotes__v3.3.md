@@ -18,6 +18,7 @@ sorted by most recent first
 
 * [4814b75](https://github.com/nexusformat/definitions/commit/4814b75207e06b891134af9d78eec7d14d49ab24) NXreflections-1.1
 * [4aa4215](https://github.com/nexusformat/definitions/commit/4aa421552297060fb9daa71dd8ec3d57713444df) Schema-3.3
+* [e888dac](https://github.com/nexusformat/definitions/commit/e888dacf02712522f28c1b598c6b7855da5fff46) NXcanSAS-1.0
 
 ### Pull Requests
 
