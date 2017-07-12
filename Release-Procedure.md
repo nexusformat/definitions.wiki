@@ -2,7 +2,8 @@ Describes how to make a new release of the NeXus definitions repository.
 
 ## Preparatory Steps
 
-1. create a GitHub milestone for the new release, assign a date this is expected to be complete
+1. create a GitHub milestone for the new release
+   - assign (estimate) a date this is expected to be complete
 2. create issues and assign them to the milestone
 2. commit work referencing the issues by number in the commit message, such as `#175 resolve ambiguity`
 2. create pull requests, assign them to the milestone
