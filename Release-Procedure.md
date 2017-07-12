@@ -2,9 +2,10 @@ Describes how to make a new release of the NeXus definitions repository.
 
 ## Preparatory Steps
 
-1. create a GitHub milestone for the new release
+1. create a GitHub [milestone](https://help.github.com/articles/tracking-the-progress-of-your-work-with-milestones/) for the new release
+   - start here: https://github.com/nexusformat/definitions/milestones
    - assign (estimate) a date this is expected to be complete
-2. create issues and assign them to the milestone
+2. create issues and [assign them to the milestone](https://help.github.com/articles/associating-milestones-with-issues-and-pull-requests/)
 2. commit work referencing the issues by number in the commit message, such as `#175 resolve ambiguity`
 2. create pull requests, assign them to the milestone
 2. create tags for new or modified NXDL files, assign them to the milestone
