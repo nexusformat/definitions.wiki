@@ -14,6 +14,7 @@ Describes how to make a new release of the NeXus definitions repository.
 
 1. resolve (merge or close) pull requests for milestone
 2. check that all milestone issues are closed
+2. announce that new release is forthcoming via `nexus@nexusformat.org`
 2. Change the version in the NXDL file (such as `v3.3`)
 2. Commit the changes into the repository and note the GitHub commit code (SHA)
 2. Create a tag from that commit using the same version string (such as `v3.3`)
@@ -28,6 +29,7 @@ Describes how to make a new release of the NeXus definitions repository.
    - `nexus-` + release name + yyyy-mm-dd + GitHub commit code + `.pdf`
    - example: `nexus-v3.2-2016-11-22-32b130a.pdf`
 2. Commit the PDF manual as-built into https://github.com/nexusformat/definitions/legacy_docs
+2. Announce the new release to the community via: `nexus@nexusformat.org`
 
 --------------
 
