@@ -38,6 +38,7 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
    - example: `nexus-v3.2-2016-11-22-32b130a.pdf`
 2. Commit the PDF manual as-built into https://github.com/nexusformat/definitions/legacy_docs
 2. Announce the new release to the community via: `nexus@nexusformat.org`
+2. close the milestone
 
 --------------
 
