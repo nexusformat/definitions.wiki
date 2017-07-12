@@ -1,15 +1,31 @@
 Describes how to make a new release of the NeXus definitions repository.
 
-*    Make the changes to file(s) in the definitions repository
-*    Change the version in the NXDL file (such as `v3.3`)
-*    Commit the changes into the repository and note the GitHub commit code (SHA)
-*    Create a tag from that commit using the same version string (such as `v3.3`)
-*    Create a release from that tag using the same version string (such as `v3.3`)
-*    Build a PDF version of the manual
-     - follow the naming pattern in use
-     - `nexus-` + release name + yyyy-mm-dd + GitHub commit code + `.pdf`
-     - example: `nexus-v3.2-2016-11-22-32b130a.pdf`
-*    Commit the PDF manual as-built into https://github.com/nexusformat/definitions/legacy_docs
+## Preparatory Steps
+
+1. create a GitHub milestone for the new release, assign a date this is expected to be complete
+2. create issues and assign them to the milestone
+2. commit work referencing the issues by number in the commit message, such as `#175 resolve ambiguity`
+2. create pull requests, assign them to the milestone
+2. create tags for new or modified NXDL files, assign them to the milestone
+
+## Release Steps
+
+1. resolve (merge or close) pull requests for milestone
+2. check that all milestone issues are closed
+2. Change the version in the NXDL file (such as `v3.3`)
+2. Commit the changes into the repository and note the GitHub commit code (SHA)
+2. Create a tag from that commit using the same version string (such as `v3.3`)
+2. Create a release from that tag using the same version string (such as `v3.3`)
+2. generate new wiki page for the release notes
+   - use `utils/create_release_notes.py` script
+2. reference new release notes on master page: 
+   https://github.com/nexusformat/definitions/wiki/Release-Notes 
+   (newest release first)
+2. Build a PDF version of the (new version of the) manual
+   - follow the naming pattern in use
+   - `nexus-` + release name + yyyy-mm-dd + GitHub commit code + `.pdf`
+   - example: `nexus-v3.2-2016-11-22-32b130a.pdf`
+2. Commit the PDF manual as-built into https://github.com/nexusformat/definitions/legacy_docs
 
 --------------
 
