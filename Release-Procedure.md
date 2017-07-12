@@ -20,8 +20,10 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 
 ## Release Steps
 
-1. resolve (merge or close) pull requests for milestone
-2. check that all milestone issues are closed
+1. resolve pull requests for milestone
+   - or merge, close, or reassign to different milestone(s)
+2. resolve issues for milestone
+   - close or reassign to different milestone(s)
 2. announce that new release is forthcoming via `nexus@nexusformat.org`
 2. Change the version in the NXDL file (such as `v3.3`)
 2. Commit the changes into the repository and note the GitHub commit code (SHA)
