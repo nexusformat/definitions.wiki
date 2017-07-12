@@ -7,7 +7,7 @@
 
 section | number
 -----  |  -----
-New Tags |  2
+New Tags |  3
 Pull Requests |  15
 Issues |  21
 Commits |  148
