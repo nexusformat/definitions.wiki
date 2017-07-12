@@ -1,6 +1,9 @@
 ## v3.3
 
-**milestone**: [NXDL 3.3](https://api.github.com/repos/nexusformat/definitions/milestones/4)
+* **documentation (PDF)**: 
+   - [download](https://github.com/nexusformat/definitions/raw/master/legacy_docs/nexus-v3.3-2017-07-12-9285af9.pdf)
+   - [view](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v3.3-2017-07-12-9285af9.pdf)
+* **milestone**: [NXDL 3.3](https://api.github.com/repos/nexusformat/definitions/milestones/4)
 
 section | number
 -----  |  -----
