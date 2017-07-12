@@ -8,8 +8,8 @@
 section | number
 -----  |  -----
 New Tags |  3
-Pull Requests |  15
-Issues |  21
+Pull Requests |  16
+Issues |  22
 Commits |  148
 
 ### Tags
@@ -25,6 +25,7 @@ sorted by most recent first
 sorted by increasing pull request number
 
 * [#540](https://github.com/nexusformat/definitions/pull/540) (merged) Issue 539
+* [#516](https://github.com/nexusformat/definitions/pull/516) (merged) (issue 492) NXcanSAS v1.0 release
 * [#542](https://github.com/nexusformat/definitions/pull/542) (merged) NXmx multimodule and dectris changes
 * [#549](https://github.com/nexusformat/definitions/pull/549) (closed) fixes #545 - units type AXISUNITS
 * [#550](https://github.com/nexusformat/definitions/pull/550) (merged) Issue 546 minOccurs=0 to required=false
@@ -46,6 +47,7 @@ sorted by increasing issue number
 
 * [#177](https://github.com/nexusformat/definitions/issues/177) NXcharacterization needs proper documentation
 * [#281](https://github.com/nexusformat/definitions/issues/281) allow string array content 
+* [#492](https://github.com/nexusformat/definitions/issues/492) move NXcanSAS to applications
 * [#504](https://github.com/nexusformat/definitions/issues/504) NXreflections
 * [#526](https://github.com/nexusformat/definitions/issues/526) defs_intro.rst needs to be updated
 * [#535](https://github.com/nexusformat/definitions/issues/535) revise or remove the suggestion in NXpositioner
