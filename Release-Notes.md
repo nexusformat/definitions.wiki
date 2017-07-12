@@ -6,3 +6,10 @@
 * release [v3.3](https://github.com/prjemian/spec2nexus/wiki/releasenotes__v3.3)
 * release [v3.2](https://github.com/nexusformat/definitions/releases/tag/v3.2)
 * release [v3.1.0](https://github.com/nexusformat/definitions/releases/tag/v3.1.0)
+
+
+-------
+
+**`#`** (prefix): issue or pull request
+
+**hash tag**: a specific set of changes, such as `abc1234`
