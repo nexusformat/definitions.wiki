@@ -1,5 +1,15 @@
-# Requirements #
+# Building #
 
+To build the documentation, several software packages must be available on your system. The requirements are pretty much the same for Linux, Macintosh, and Windows
+
+* command line
+* GNU make
+* Python (>=2.7)
+  * Sphinx
+* xsltproc
+* a working LaTeX installation
+
+# Requirements #
 The definitions repository provides:
 
 * NeXus NXDL specifications for:
@@ -17,14 +27,3 @@ Software that may use the NXDL files directly includes:
 
 * NeXus HDF5 data file validation software
 * NeXus HDF5 data file writing/editing software
-
-## Building ##
-
-To build the documentation, several software packages must be available on your system. The requirements are pretty much the same for Linux, Macintosh, and Windows
-
-* command line
-* GNU make
-* Python (>=2.7)
-* Sphinx
-* xsltproc
-* a working LaTeX installation
