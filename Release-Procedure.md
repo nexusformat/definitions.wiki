@@ -35,9 +35,10 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
    https://github.com/nexusformat/definitions/wiki/Release-Notes 
    (newest release first)
 2. Build a PDF version of the (new version of the) manual
-   - follow the naming pattern in use
+   - follow the naming pattern *now* in use (year.month, the old style was major.minor)
    - `nexus-` + release name + yyyy-mm-dd + GitHub commit code + `.pdf`
-   - example: `nexus-v3.2-2016-11-22-32b130a.pdf`
+   - example new way: `nexus2018.4-2018-04-30-abc1234.pdf`
+   - example old way: `nexus-v3.2-2016-11-22-32b130a.pdf`
 2. Commit the PDF manual as-built into https://github.com/nexusformat/definitions/tree/master/legacy_docs
 2. add link in the release notes to the documentation PDF
 2. Announce the new release to the community via: `nexus@nexusformat.org`
