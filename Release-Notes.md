@@ -2,7 +2,7 @@
 
 (starting from v3.3)
 
-* release v3.4: planned 2018-01
+* release 2018.4: planned 2018-04
 * release [v3.3](https://github.com/nexusformat/definitions/wiki/releasenotes__v3.3)
 * release [v3.2](https://github.com/nexusformat/definitions/releases/tag/v3.2)
 * release [v3.1.0](https://github.com/nexusformat/definitions/releases/tag/v3.1.0)
