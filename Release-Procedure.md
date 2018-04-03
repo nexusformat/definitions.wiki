@@ -4,7 +4,7 @@ Describes how to make a new release of the NeXus definitions repository.
 
 Start planning long before the time to make a new release.
 These preparatory steps will be useful in automatically creating a set of
-release notes ([example](https://github.com/nexusformat/definitions/wiki/releasenotes__v3.3)).
+release notes ([example](https://github.com/nexusformat/definitions/wiki/releasenotes__2018.4)).
 
 1. create a GitHub [milestone](https://help.github.com/articles/tracking-the-progress-of-your-work-with-milestones/) for the new release
    - start here: https://github.com/nexusformat/definitions/milestones
@@ -25,10 +25,10 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 2. resolve issues for milestone
    - close or reassign to different milestone(s)
 2. announce that new release is forthcoming via `nexus@nexusformat.org`
-2. Change the version in the NXDL file (such as `v3.3`)
+2. Change the version in the NXDL file (such as `2018.4`)
 2. Commit the changes into the repository and note the GitHub commit code (SHA)
-2. Create a tag from that commit using the same version string (such as `v3.3`)
-2. Create a release from that tag using the same version string (such as `v3.3`)
+2. Create a tag from that commit using the same version string (such as `2018.4`)
+2. Create a release from that tag using the same version string (such as `2018.4`)
 2. generate new wiki page for the release notes
    - use `utils/create_release_notes.py` script
 2. reference new release notes on master page: 
