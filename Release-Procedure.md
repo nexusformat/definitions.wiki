@@ -50,3 +50,5 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 
 * https://github.com/nexusformat/NIAC/issues/1#issuecomment-308834940
 * https://github.com/nexusformat/NIAC/issues/1#issuecomment-308838075
+* https://github.com/nexusformat/definitions/issues/597 (CodeCamp2017: change versioning procedures)
+* https://github.com/nexusformat/definitions/blob/master/utils/create_release_notes.py (code to build release notes)
