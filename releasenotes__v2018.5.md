@@ -1,5 +1,6 @@
 ## v2018.5
 
+* **release**: [v2018.5](https://github.com/nexusformat/definitions/releases/tag/v2018.5)
 * **documentation (PDF)**: 
    - [download]()
    - [view]()
