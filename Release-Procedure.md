@@ -25,7 +25,7 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 2. resolve issues for milestone
    - close or reassign to different milestone(s)
 2. announce that new release is forthcoming via `nexus@nexusformat.org`
-2. Change the version in the `NXDL_VERSION` file (such as `2018.4`)
+2. Change the version in the `NXDL_VERSION` file (such as `3.4`)
 2. Commit the changes into the repository and note the GitHub commit code (SHA)
 2. Create a tag from that commit using the same version string (such as `2018.4`)
 2. Create a release from that tag using the same version string (such as `2018.4`)
