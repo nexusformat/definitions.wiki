@@ -15,7 +15,7 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
    - this cross-reference is needed to build the release notes
 2. create pull requests, assign them to the milestone
    - this cross-reference is needed to build the release notes
-2. create tags for new or modified NXDL files, assign them to the milestone
+2. create tags for new or modified NXDL files, (can't assign them to the milestone, see [SO](https://stackoverflow.com/questions/31695624/linked-reference-to-a-github-milestone-in-a-tag-or-commit-message#33613132))
    - this cross-reference is needed to build the release notes
 
 ## Release Steps
