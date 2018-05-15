@@ -2,8 +2,8 @@
 
 * **release**: [v2018.5](https://github.com/nexusformat/definitions/releases/tag/v2018.5)
 * **documentation (PDF)**: 
-   - [download]()
-   - [view]()
+   - [download](https://github.com/nexusformat/definitions/raw/master/legacy_docs/nexus-v2018.5-2018-05-15-a3045fd.pdf)
+   - [view](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v2018.5-2018-05-15-a3045fd.pdf)
 * **milestone**: [NXDL 2018.5](https://api.github.com/repos/nexusformat/definitions/milestones/6)
 
 section | number
