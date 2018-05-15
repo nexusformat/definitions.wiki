@@ -25,10 +25,10 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 2. resolve issues for milestone
    - close or reassign to different milestone(s)
 2. announce that new release is forthcoming via `nexus@nexusformat.org`
-2. Change the version in the `NXDL_VERSION` file (such as `2018.4`)
+2. Change the version in the `NXDL_VERSION` file (such as `v2018.4`)
 2. Commit the changes into the repository and note the GitHub commit code (SHA)
-2. Create a tag from that commit using the same version string (such as `2018.4`)
-2. Create a release from that tag using the same version string (such as `2018.4`)
+2. Create a tag from that commit using the same version string (such as `v2018.4`)
+2. Create a release from that tag using the same version string (such as `v2018.4`)
 2. generate new wiki page for the release notes
    - use `utils/create_release_notes.py` script
 2. reference new release notes on master page: 
@@ -37,7 +37,7 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 2. Build a PDF version of the (new version of the) manual
    - follow the naming pattern [*now* in use](https://github.com/nexusformat/definitions/issues/597) (year.month, the old style was major.minor)
    - `nexus-` + release name + yyyy-mm-dd + GitHub commit code + `.pdf`
-   - example new way: `nexus-2018.4-2018-04-30-abc1234.pdf`
+   - example new way: `nexus-v2018.4-2018-04-30-abc1234.pdf`
    - example old way: `nexus-v3.2-2016-11-22-32b130a.pdf`
 2. Commit the PDF manual as-built into https://github.com/nexusformat/definitions/tree/master/legacy_docs
 2. add link in the release notes to the documentation PDF
