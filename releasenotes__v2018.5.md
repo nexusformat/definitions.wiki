@@ -11,7 +11,7 @@ section | number
 New Tags |  1
 Pull Requests |  14
 Issues |  19
-Commits |  77
+Commits |  75
 
 ### Tags
 
@@ -133,5 +133,3 @@ Commits |  77
 * [8c1eeea](https://github.com/nexusformat/definitions/commit/8c1eeeaecb1d98234c63d3537654c297eed08d7e) new version: v3.4
 * [44362da](https://github.com/nexusformat/definitions/commit/44362da51d2b19ee66ea0eb67772ec51b75c64c7) #624 look for credentials in HOME/.config
 * [a3045fd](https://github.com/nexusformat/definitions/commit/a3045fd7ff0029adc811d9ed92f42ad51007f32d) new release: v2018.5
-* [7f3e976](https://github.com/nexusformat/definitions/commit/7f3e976dba96638ab39febb2c3e9cc21ce07def2) release steps 10-11: publish the manual
-* [1aa7397](https://github.com/nexusformat/definitions/commit/1aa7397b9a24ebb26d254ac05847ab61748e413b) point to the release procedure wiki
