@@ -3,6 +3,7 @@
 (starting from v3.3)
 
 * next release expected ...
+* release [v2020.1](https://github.com/nexusformat/definitions/wiki/releasenotes__v2020.1)
 * release [v2018.5](https://github.com/nexusformat/definitions/wiki/releasenotes__v2018.5)
 * release [v3.3](https://github.com/nexusformat/definitions/wiki/releasenotes__v3.3)
 * release [v3.2](https://github.com/nexusformat/definitions/releases/tag/v3.2)
