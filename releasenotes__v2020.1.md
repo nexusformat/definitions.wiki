@@ -1,24 +1,25 @@
 ## NXDL 2020.1
 
-* **date/time**: 2020-01-28 09:23:12.551701
-* **release**: v2020.1rc2
-* **documentation**: [PDF](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v2020.1rc2-2020-01-28-ddd95149.pdf)
+* **date/time**: 2020-01-31 07:16:55.317158
+* **release**: 
+* **documentation**: [PDF](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v2020.1-2020-01-31-5c4cfecf.pdf)
 * **milestone**: [NXDL 2020.1](https://api.github.com/repos/nexusformat/definitions/milestones/8)
 
 section | quantity
 -----  |  -----
-New Tags | 3
-Pull Requests | 44
-Issues | 57
-Commits | 220
+[New Tags](#tags) | 4
+[Pull Requests](#pull-requests) | 52
+[Issues](#issues) | 60
+[Commits](#commits) | 240
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
-[09fd569](https://github.com/nexusformat/definitions/commit/09fd569044c3172cabb6cd055888a0dd7fc457d6) | 2020-01-28 | create_zenodo_doi
-[4f6ef8d](https://github.com/nexusformat/definitions/commit/4f6ef8d592feffbef5f2d8af947f72d794656dc9) | 2020-01-28 | v2020.1rc1
-[ddd9514](https://github.com/nexusformat/definitions/commit/ddd95149376ccf939a44d19aa26d406aed60c096) | 2020-01-28 | v2020.1rc2
+[09fd569](https://github.com/nexusformat/definitions/commit/09fd569044c3172cabb6cd055888a0dd7fc457d6) | 2020-01-31 | create_zenodo_doi
+[5c4cfec](https://github.com/nexusformat/definitions/commit/5c4cfecfbc2adae35014cd324bb6271eae710899) | 2020-01-31 | v2020.1
+[4f6ef8d](https://github.com/nexusformat/definitions/commit/4f6ef8d592feffbef5f2d8af947f72d794656dc9) | 2020-01-31 | v2020.1rc1
+[ddd9514](https://github.com/nexusformat/definitions/commit/ddd95149376ccf939a44d19aa26d406aed60c096) | 2020-01-31 | v2020.1rc2
 
 ### Pull Requests
 
@@ -28,46 +29,54 @@ pull request | date | state | title
 [#614](https://github.com/nexusformat/definitions/pull/614) | 2020-01-28 | merged | Pdb (new base class) in nexus
 [#627](https://github.com/nexusformat/definitions/pull/627) | 2018-10-24 | merged | Nxquadric 1
 [#628](https://github.com/nexusformat/definitions/pull/628) | 2020-01-27 | merged | NXcxi_ptycho contributed definition
-[#635](https://github.com/nexusformat/definitions/pull/635) | 2020-01-28 | merged | define diffractometer in NXinstrument -- issue 632
-[#637](https://github.com/nexusformat/definitions/pull/637) | 2020-01-28 | merged | sphinx configuration - issue 631
+[#635](https://github.com/nexusformat/definitions/pull/635) | 2020-01-30 | merged | define diffractometer in NXinstrument -- issue 632
+[#637](https://github.com/nexusformat/definitions/pull/637) | 2020-01-30 | merged | sphinx configuration - issue 631
 [#644](https://github.com/nexusformat/definitions/pull/644) | 2020-01-18 | merged | Fix NXtransformation example
 [#646](https://github.com/nexusformat/definitions/pull/646) | 2019-01-21 | merged | Correct a typo in NXsolid_geometry.nxdl.xml
 [#649](https://github.com/nexusformat/definitions/pull/649) | 2020-01-18 | merged | Changes to fields and description of NXdisk_chopper
-[#652](https://github.com/nexusformat/definitions/pull/652) | 2020-01-27 | merged | Clarify data_origin and data_size.  Resolves #650.
-[#654](https://github.com/nexusformat/definitions/pull/654) | 2020-01-27 | merged | Allow multi-image masks. Resolves #651.
-[#655](https://github.com/nexusformat/definitions/pull/655) | 2020-01-27 | merged | Add per-image dynamic_mask as option for NXdetector. Resolves #651.
-[#657](https://github.com/nexusformat/definitions/pull/657) | 2020-01-24 | merged | Added time-stamp strategy documentation
+[#652](https://github.com/nexusformat/definitions/pull/652) | 2020-01-30 | merged | Clarify data_origin and data_size.  Resolves #650.
+[#654](https://github.com/nexusformat/definitions/pull/654) | 2020-01-30 | merged | Allow multi-image masks. Resolves #651.
+[#655](https://github.com/nexusformat/definitions/pull/655) | 2020-01-30 | merged | Add per-image dynamic_mask as option for NXdetector. Resolves #651.
+[#657](https://github.com/nexusformat/definitions/pull/657) | 2020-01-30 | merged | Added time-stamp strategy documentation
 [#666](https://github.com/nexusformat/definitions/pull/666) | 2020-01-23 | merged | Added documentation for variants to datarules.rst
 [#668](https://github.com/nexusformat/definitions/pull/668) | 2020-01-27 | merged | Reduce number of mandatory fields in NXcxi_ptycho
-[#669](https://github.com/nexusformat/definitions/pull/669) | 2020-01-27 | merged | NXmx: add NXsource and make name in NXsource and NXinstrument required
-[#672](https://github.com/nexusformat/definitions/pull/672) | 2020-01-28 | merged | resolve Sphinx errors
-[#675](https://github.com/nexusformat/definitions/pull/675) | 2020-01-28 | merged | long_name values swapped in verysimple example
-[#678](https://github.com/nexusformat/definitions/pull/678) | 2020-01-28 | closed | NXdetector drawings
-[#679](https://github.com/nexusformat/definitions/pull/679) | 2020-01-28 | merged | additional NXdetector documentation
-[#684](https://github.com/nexusformat/definitions/pull/684) | 2020-01-28 | merged | sync this branch with master
-[#685](https://github.com/nexusformat/definitions/pull/685) | 2020-01-28 | merged | integrate NIAC decision on errors & uncertainties
-[#686](https://github.com/nexusformat/definitions/pull/686) | 2020-01-28 | closed | sync this branch with master
-[#690](https://github.com/nexusformat/definitions/pull/690) | 2020-01-28 | merged | change "guess" highlight to language-specific
+[#669](https://github.com/nexusformat/definitions/pull/669) | 2020-01-30 | merged | NXmx: add NXsource and make name in NXsource and NXinstrument required
+[#672](https://github.com/nexusformat/definitions/pull/672) | 2020-01-30 | merged | resolve Sphinx errors
+[#675](https://github.com/nexusformat/definitions/pull/675) | 2020-01-30 | merged | long_name values swapped in verysimple example
+[#678](https://github.com/nexusformat/definitions/pull/678) | 2020-01-30 | closed | NXdetector drawings
+[#679](https://github.com/nexusformat/definitions/pull/679) | 2020-01-30 | merged | additional NXdetector documentation
+[#684](https://github.com/nexusformat/definitions/pull/684) | 2020-01-30 | merged | sync this branch with master
+[#685](https://github.com/nexusformat/definitions/pull/685) | 2020-01-30 | merged | integrate NIAC decision on errors & uncertainties
+[#686](https://github.com/nexusformat/definitions/pull/686) | 2020-01-30 | closed | sync this branch with master
+[#690](https://github.com/nexusformat/definitions/pull/690) | 2020-01-30 | merged | change "guess" highlight to language-specific
 [#694](https://github.com/nexusformat/definitions/pull/694) | 2020-01-28 | merged | change NXparameter to NXparameters
-[#698](https://github.com/nexusformat/definitions/pull/698) | 2020-01-28 | merged | Use consistent terms in manual when names are flexible.
+[#698](https://github.com/nexusformat/definitions/pull/698) | 2020-01-30 | merged | Use consistent terms in manual when names are flexible.
 [#701](https://github.com/nexusformat/definitions/pull/701) | 2020-01-27 | merged | Clarify documentation to fix #307
 [#702](https://github.com/nexusformat/definitions/pull/702) | 2020-01-26 | merged | Ticket663 use gh pages
-[#704](https://github.com/nexusformat/definitions/pull/704) | 2020-01-27 | merged | Clarify note on IUCr coordinate system.
-[#706](https://github.com/nexusformat/definitions/pull/706) | 2020-01-27 | closed | Per shot wavelength
-[#707](https://github.com/nexusformat/definitions/pull/707) | 2020-01-28 | merged | adjust links for h5toText, now punx tree
+[#704](https://github.com/nexusformat/definitions/pull/704) | 2020-01-30 | merged | Clarify note on IUCr coordinate system.
+[#706](https://github.com/nexusformat/definitions/pull/706) | 2020-01-30 | closed | Per shot wavelength
+[#707](https://github.com/nexusformat/definitions/pull/707) | 2020-01-30 | merged | adjust links for h5toText, now punx tree
 [#710](https://github.com/nexusformat/definitions/pull/710) | 2020-01-27 | merged | Correct slow/fast pixel direction documentation to fix #695
-[#713](https://github.com/nexusformat/definitions/pull/713) | 2020-01-28 | merged | copyright 2020
-[#715](https://github.com/nexusformat/definitions/pull/715) | 2020-01-28 | merged | certain unit tests had failed
+[#713](https://github.com/nexusformat/definitions/pull/713) | 2020-01-30 | merged | copyright 2020
+[#715](https://github.com/nexusformat/definitions/pull/715) | 2020-01-30 | merged | certain unit tests had failed
 [#716](https://github.com/nexusformat/definitions/pull/716) | 2020-01-27 | closed | Set minOccurs to zero for unneeded items in NXsource of NXmx
-[#717](https://github.com/nexusformat/definitions/pull/717) | 2020-01-27 | merged | Per shot wavelength, second try
-[#718](https://github.com/nexusformat/definitions/pull/718) | 2020-01-28 | merged | update Sphinx config to 2.3.1
+[#717](https://github.com/nexusformat/definitions/pull/717) | 2020-01-30 | merged | Per shot wavelength, second try
+[#718](https://github.com/nexusformat/definitions/pull/718) | 2020-01-30 | merged | update Sphinx config to 2.3.1
 [#719](https://github.com/nexusformat/definitions/pull/719) | 2020-01-27 | merged | Improved documentation about time stamped data
 [#722](https://github.com/nexusformat/definitions/pull/722) | 2020-01-27 | merged | Remove some references to NAPI for #699
-[#723](https://github.com/nexusformat/definitions/pull/723) | 2020-01-28 | merged | describe field suffixes reserved by NeXus
-[#726](https://github.com/nexusformat/definitions/pull/726) | 2020-01-28 | merged | cleanup in nxdl.xsd
-[#734](https://github.com/nexusformat/definitions/pull/734) | 2020-01-28 | merged | clarify the nature of application definitions
-[#735](https://github.com/nexusformat/definitions/pull/735) | 2020-01-28 | merged | Revise release note scripting
+[#723](https://github.com/nexusformat/definitions/pull/723) | 2020-01-30 | merged | describe field suffixes reserved by NeXus
+[#726](https://github.com/nexusformat/definitions/pull/726) | 2020-01-30 | merged | cleanup in nxdl.xsd
+[#731](https://github.com/nexusformat/definitions/pull/731) | 2020-01-30 | merged | added type="NX_FLOAT"
+[#734](https://github.com/nexusformat/definitions/pull/734) | 2020-01-30 | merged | clarify the nature of application definitions
+[#735](https://github.com/nexusformat/definitions/pull/735) | 2020-01-30 | merged | Revise release note scripting
+[#736](https://github.com/nexusformat/definitions/pull/736) | 2020-01-30 | merged | cite API contributions
 [#737](https://github.com/nexusformat/definitions/pull/737) | 2020-01-27 | merged | Update example for new axes syntax and for HDF 1.8.0 and above
+[#743](https://github.com/nexusformat/definitions/pull/743) | 2020-01-30 | merged | From code camp, clarify NXmx/NXdetector depends_on field.
+[#744](https://github.com/nexusformat/definitions/pull/744) | 2020-01-30 | merged | From code camp, Make NXmx/NXdata optional.
+[#745](https://github.com/nexusformat/definitions/pull/745) | 2020-01-30 | merged | From code camp, add note to NXmx that file_name and file_time are recommended
+[#750](https://github.com/nexusformat/definitions/pull/750) | 2020-01-30 | closed | in release notes TOC, link to each subsection
+[#751](https://github.com/nexusformat/definitions/pull/751) | 2020-01-30 | merged | in release notes TOC, add link to each subsection
+[#752](https://github.com/nexusformat/definitions/pull/752) | 2020-01-30 | merged | NXreflections tidy
 
 ### Issues
 
@@ -89,6 +98,7 @@ issue | date | title
 [#625](https://github.com/nexusformat/definitions/issues/625) | 2018-10-26 | What file extension to use?
 [#626](https://github.com/nexusformat/definitions/issues/626) | 2018-10-26 | Create DOI for current NeXus definitions release
 [#629](https://github.com/nexusformat/definitions/issues/629) | 2020-01-26 | "Are there examples of NeXus data?" - asked at Nobugs 2018
+[#630](https://github.com/nexusformat/definitions/issues/630) | 2020-01-30 | "Are there examples of code that reads NeXus data?" - asked at Nobugs 2018
 [#631](https://github.com/nexusformat/definitions/issues/631) | 2018-10-26 | update the sphinx configuration
 [#632](https://github.com/nexusformat/definitions/issues/632) | 2019-05-14 | define diffractometer in NXinstrument
 [#633](https://github.com/nexusformat/definitions/issues/633) | 2018-10-25 | in NXdata, field "errors" should be "ERRORS"
@@ -123,6 +133,7 @@ issue | date | title
 [#720](https://github.com/nexusformat/definitions/issues/720) | 2020-01-23 | PDF manual does not build
 [#721](https://github.com/nexusformat/definitions/issues/721) | 2020-01-23 | DATASET_errors naming convention should appear in manual
 [#725](https://github.com/nexusformat/definitions/issues/725) | 2020-01-23 | cleanup in nxdl.xsd
+[#727](https://github.com/nexusformat/definitions/issues/727) | 2020-01-30 | NXreflections still looks like an application definition even though it is now a base class
 [#729](https://github.com/nexusformat/definitions/issues/729) | 2020-01-26 | create_release_notes.py should use SHA credentials
 [#732](https://github.com/nexusformat/definitions/issues/732) | 2020-01-24 | Makefile can't build the PDF manual
 [#733](https://github.com/nexusformat/definitions/issues/733) | 2020-01-24 | editing needed in datarules.rst new content
@@ -130,6 +141,7 @@ issue | date | title
 [#739](https://github.com/nexusformat/definitions/issues/739) | 2020-01-27 | writer_2_1 example broken
 [#740](https://github.com/nexusformat/definitions/issues/740) | 2020-01-27 | Bad indentation in <doc> of NXcxi_ptycho
 [#741](https://github.com/nexusformat/definitions/issues/741) | 2020-01-27 | add h5py example reader using attributes to find default plottable data
+[#749](https://github.com/nexusformat/definitions/issues/749) | 2020-01-30 | in release notes, TOC link to each subsection
 
 ### Commits
 
@@ -332,12 +344,14 @@ commit | date | message
 [9d846cf](https://github.com/nexusformat/definitions/commit/9d846cf7b5a72eec1313c956440e08e25d378af7) | 2020-01-23 | Merge branch 'master' into errors_uncertainties_634
 [b58410c](https://github.com/nexusformat/definitions/commit/b58410cf35a516bd2fd5e8c69f5d7b63fe169efb) | 2020-01-23 | TST #634 GitHub API creds changed
 [6531416](https://github.com/nexusformat/definitions/commit/6531416ed0e116ab9f821d54092f8f63b525f0c9) | 2020-01-23 | Revert "added type="NX_FLOAT" to energy field for monochromator"
+[a7b5ddf](https://github.com/nexusformat/definitions/commit/a7b5ddf60c4372ed3c879ade13d5604e60286b23) | 2020-01-23 | added type="NX_FLOAT"
 [f33244e](https://github.com/nexusformat/definitions/commit/f33244e08896782ffdc3e63e0d9f9de7e827c132) | 2020-01-23 | Merge pull request #685 from nexusformat/errors_uncertainties_634
 [508170b](https://github.com/nexusformat/definitions/commit/508170bf08f5f8ad62903bb12d94ba8cf44a43d3) | 2020-01-23 | [releng] Publish the manual for release candidate
 [e11f332](https://github.com/nexusformat/definitions/commit/e11f332e471aae0f120f8a5ad74b16b2ff595ee3) | 2020-01-24 | fixes #732
 [4f2782b](https://github.com/nexusformat/definitions/commit/4f2782b564c331f515c374f2f004153585036d52) | 2020-01-24 | fixes #733
 [1b49316](https://github.com/nexusformat/definitions/commit/1b4931681ab1e5fd503ce974c2f71f94d7234746) | 2020-01-24 | fixes #697
 [7e7bfb5](https://github.com/nexusformat/definitions/commit/7e7bfb517dbf1859a56b881727d4f2968d40544d) | 2020-01-26 | Update jenkins_build
+[b0cd21a](https://github.com/nexusformat/definitions/commit/b0cd21a0f0249e87c90f140c9bc9b1cb8d84bdf4) | 2020-01-26 | fixes #630
 [b813746](https://github.com/nexusformat/definitions/commit/b8137460b68833aa46957a462518294ab24265da) | 2020-01-26 | Update example for new axes syntax and for HDF 1.8.0 and above
 [7d6e063](https://github.com/nexusformat/definitions/commit/7d6e063c9e405b2ddeb3012acdc1b875451dd364) | 2020-01-26 | Update jenkins_build
 [c94f269](https://github.com/nexusformat/definitions/commit/c94f269b7a20d9b22ec726e4194608dc9029e06d) | 2020-01-26 | Update jenkins_build
@@ -348,10 +362,28 @@ commit | date | message
 [8e3ceb4](https://github.com/nexusformat/definitions/commit/8e3ceb46c18305732a0593f0e8cc95e7b9a65d6c) | 2020-01-27 | fixes #739
 [e38f2ec](https://github.com/nexusformat/definitions/commit/e38f2ec2c48e63cfa61d112266dcbb4d2eee7e03) | 2020-01-27 | fixes #740
 [ea59d8c](https://github.com/nexusformat/definitions/commit/ea59d8c5783728aef65dc38008316095953a1ab1) | 2020-01-27 | fixes #741
+[063e214](https://github.com/nexusformat/definitions/commit/063e214bf8f8cb45fa4990d01fb42f2cbcd99a0b) | 2020-01-27 | MNT #736 per review comment
 [a1bf807](https://github.com/nexusformat/definitions/commit/a1bf807461d8a9b0de46f437027d1f2bbf2a2fa6) | 2020-01-27 | Merge pull request #737 from nexusformat/Ticket665_update_c_example
+[d32e219](https://github.com/nexusformat/definitions/commit/d32e219f06b716562f87982ea1527384d44eff9e) | 2020-01-27 | DOC #630
 [9b9e61d](https://github.com/nexusformat/definitions/commit/9b9e61d281a76dfe3ddcf248c10d7e495a1fc84c) | 2020-01-28 | link to Find the plottable data (datarules)
 [21ca1a6](https://github.com/nexusformat/definitions/commit/21ca1a6d1c188fe595c655e25afd1a8390aa722f) | 2020-01-28 | TST #728 developer testing
 [ea90f86](https://github.com/nexusformat/definitions/commit/ea90f86b5f1874362b537373e91e70dd9f39876a) | 2020-01-28 | fixes #728
 [d2646cc](https://github.com/nexusformat/definitions/commit/d2646ccb79c0ec41fe37797827a2eef8954258ea) | 2020-01-28 | Allow git protocol url in git/config
 [b97de27](https://github.com/nexusformat/definitions/commit/b97de277df80b58dec6e19b3e7879c632627a9bf) | 2020-01-28 | Merge pull request #734 from nexusformat/697-new-faq
 [ddd9514](https://github.com/nexusformat/definitions/commit/ddd95149376ccf939a44d19aa26d406aed60c096) | 2020-01-28 | Update NXDL version for release candidate 2
+[7d332d3](https://github.com/nexusformat/definitions/commit/7d332d33453d0324107ef09852a6d4a1cfe2ba8c) | 2020-01-28 | [releng] Publish the manual for second release candidate
+[1c7bb16](https://github.com/nexusformat/definitions/commit/1c7bb16cd2ad5f917d3d39a5dff4ac8298e2400c) | 2020-01-30 | From code camp, clarify NXmx/NXdetector depends_on field.
+[60ed751](https://github.com/nexusformat/definitions/commit/60ed751e87ec280bfe5c3530efbf0f80ad3de48c) | 2020-01-30 | Smart quotes -> single quotes
+[183e24d](https://github.com/nexusformat/definitions/commit/183e24df947fe5c213fdc546bc45709d1314834e) | 2020-01-30 | From code camp, Make NXmx/NXdata optional.
+[cf6cf7c](https://github.com/nexusformat/definitions/commit/cf6cf7c87eef5c98528d692bcf1ca5bb7e38350e) | 2020-01-30 | Documentation for the NXdata group
+[6a288c6](https://github.com/nexusformat/definitions/commit/6a288c67f1558bd4b4bd167b8395a9925a5b838d) | 2020-01-30 | From code camp, add note to NXmx that file_name and file_time are recommended.
+[a01f83d](https://github.com/nexusformat/definitions/commit/a01f83ddd96b789bb96b638f5d2d8ccf2f6dce25) | 2020-01-30 | Comments from code review
+[2bdb84a](https://github.com/nexusformat/definitions/commit/2bdb84afe0fef972a356899bf40cf57cb4a44a88) | 2020-01-30 | Add `` to file_name and file_time
+[b0e88fd](https://github.com/nexusformat/definitions/commit/b0e88fde27b41d272e4f94b7bea15d1781c08762) | 2020-01-30 | fixes #749
+[9a57ec5](https://github.com/nexusformat/definitions/commit/9a57ec530f114aeaa9c7cc10cbd8087daba616ae) | 2020-01-30 | Merge pull request #751 from nexusformat/749-release-notes-links-2
+[7296ba5](https://github.com/nexusformat/definitions/commit/7296ba5226f7f7be236c9d6a3bb8b8dfa3c3629f) | 2020-01-30 | Merge pull request #736 from nexusformat/630-readers
+[cd33b1c](https://github.com/nexusformat/definitions/commit/cd33b1c3033007712792d0e3e93971f92b81e677) | 2020-01-30 | Merge pull request #731 from nexusformat/issue_730
+[bdac3d6](https://github.com/nexusformat/definitions/commit/bdac3d6a45d42991a55e5c8490f74f5682a8c3c5) | 2020-01-30 | NXreflections is a base class so remove NXentry group and definition field.
+[930d1bb](https://github.com/nexusformat/definitions/commit/930d1bb8bd4cbfdc549c011f056ab50d8ebf8af4) | 2020-01-30 | Whitespace
+[6c4d852](https://github.com/nexusformat/definitions/commit/6c4d852630df0515388ce098aaa85103647b933a) | 2020-01-30 | Code review (tidy superfluous text)
+[5c4cfec](https://github.com/nexusformat/definitions/commit/5c4cfecfbc2adae35014cd324bb6271eae710899) | 2020-01-31 | Update NXDL version for release
