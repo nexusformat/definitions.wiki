@@ -1,7 +1,7 @@
 ## NXDL 2020.1
 
 * **date/time**: 2020-01-31 07:16:55.317158
-* **release**: 
+* **release**: [v2020.1](https://github.com/nexusformat/definitions/releases/tag/v2020.1)
 * **documentation**: [PDF](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v2020.1-2020-01-31-5c4cfecf.pdf)
 * **milestone**: [NXDL 2020.1](https://api.github.com/repos/nexusformat/definitions/milestones/8)
 
