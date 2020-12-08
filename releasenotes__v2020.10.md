@@ -2,7 +2,7 @@
 
 * **date/time**: 2020-12-08 13:02:30.378944
 * **release**: 
-* **documentation**: [PDF](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v2020.10-2020-12-08-0649b8a4.pdf
+* **documentation**: [PDF](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v2020.10-2020-12-08-0649b8a4.pdf)
 * **milestone**: [NXDL 2020.10](https://api.github.com/repos/nexusformat/definitions/milestones/9)
 
 section | quantity
