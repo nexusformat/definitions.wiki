@@ -1,3 +1,486 @@
-Expected by 2022-06-30
+## NXDL v2022.06rc0
 
-Until that release, see the [project page](https://github.com/nexusformat/definitions/projects/1) for progress details.
+**_pre-release_**, release expected by 2022-06-30
+
+* **date/time**: 2022-06-24 09:48:23.966821
+* **release**: [v2022.06](https://github.com/nexusformat/definitions/releases/tag/v2022.06rc0)
+* **documentation**: https://manual.nexusformat.org/
+* **milestone**: [NXDL 2022.06](https://api.github.com/repos/nexusformat/definitions/milestones/12)
+
+section | quantity
+---  |  ---
+[New Tags](#tags) | 1
+[Pull Requests](#pull-requests) | 112
+[Issues](#issues) | 88
+[Commits](#commits) | 250
+
+### Tags
+
+tag | date | commit
+---  |  ---  |  ---
+[v2022.06rc0](https://github.com/nexusformat/definitions/releases/tag/v2022.06rc0) | 2022-06-24 | [67c35c4](https://github.com/nexusformat/definitions/commit/67c35c4ae07fdbafedfd3cc63e9b19c3f5fe8a64)
+
+### Pull Requests
+
+pull request | date | state | title
+---  |  ---  |  ---  |  ---
+[#1126](https://github.com/nexusformat/definitions/pull/1126) | 2022-06-24 | merged | Update NXDL version for 2022.06 release
+[#1123](https://github.com/nexusformat/definitions/pull/1123) | 2022-06-23 | merged | apply black code style to utils/*
+[#1122](https://github.com/nexusformat/definitions/pull/1122) | 2022-06-21 | merged | remove pyRestTable requirement
+[#1120](https://github.com/nexusformat/definitions/pull/1120) | 2022-06-22 | merged | Delete NXimage_set_em_kikuchi.yaml
+[#1119](https://github.com/nexusformat/definitions/pull/1119) | 2022-06-21 | merged | apply "black" code style to most utils/*py files
+[#1116](https://github.com/nexusformat/definitions/pull/1116) | 2022-06-20 | merged | apply black to types2rst & units2rst
+[#1114](https://github.com/nexusformat/definitions/pull/1114) | 2022-06-20 | merged | Table of Hypertext Anchors just needs first column 
+[#1113](https://github.com/nexusformat/definitions/pull/1113) | 2022-06-20 | merged | Add a link from design to data types and units lists.
+[#1112](https://github.com/nexusformat/definitions/pull/1112) | 2022-06-20 | merged | Cleanup introduction of links element
+[#1109](https://github.com/nexusformat/definitions/pull/1109) | 2022-06-20 | merged | nxdlTypes.xsd: unit restrictions should be based on xs:string
+[#1107](https://github.com/nexusformat/definitions/pull/1107) | 2022-06-17 | merged | Fix repodata link
+[#1106](https://github.com/nexusformat/definitions/pull/1106) | 2022-06-17 | merged | remove duplicate group from NXpinhole
+[#1104](https://github.com/nexusformat/definitions/pull/1104) | 2022-06-17 | merged | add sphinx todo extension
+[#1102](https://github.com/nexusformat/definitions/pull/1102) | 2022-06-17 | merged | Fix rank bug + add checks
+[#1100](https://github.com/nexusformat/definitions/pull/1100) | 2022-06-17 | merged | Document NXDL file organisation
+[#1099](https://github.com/nexusformat/definitions/pull/1099) | 2022-06-20 | merged | document all the new anchors in one page
+[#1098](https://github.com/nexusformat/definitions/pull/1098) | 2022-06-16 | merged | refactor nxdl2rst.py to use Python f-strings
+[#1097](https://github.com/nexusformat/definitions/pull/1097) | 2022-06-16 | merged | Fix Makefiles to clean up properly
+[#1095](https://github.com/nexusformat/definitions/pull/1095) | 2022-06-15 | merged | adjust string for examples so they appear on new lines
+[#1094](https://github.com/nexusformat/definitions/pull/1094) | 2022-06-15 | merged | Clean up unreferenced files for #1092
+[#1091](https://github.com/nexusformat/definitions/pull/1091) | 2022-06-16 | merged | Add depends_on and NXtransformations to more base classes
+[#1090](https://github.com/nexusformat/definitions/pull/1090) | 2022-06-20 | merged | added more specific language for the definition fields required value
+[#1089](https://github.com/nexusformat/definitions/pull/1089) | 2022-06-14 | merged | added statement to name attribute of definition group that it is case…
+[#1086](https://github.com/nexusformat/definitions/pull/1086) | 2022-06-16 | merged | improve the 'dimensions' tag rst rendering
+[#1085](https://github.com/nexusformat/definitions/pull/1085) | 2022-06-15 | merged | add NeXus Constructor and nxdl_to_hdf5.py
+[#1083](https://github.com/nexusformat/definitions/pull/1083) | 2022-06-14 | merged | delete NXspecdata contributed definition
+[#1082](https://github.com/nexusformat/definitions/pull/1082) | 2022-06-14 | merged | fix flux units and improve docs
+[#1081](https://github.com/nexusformat/definitions/pull/1081) | 2022-06-15 | merged | Appdefs cannot force NXentry usage but can advise
+[#1080](https://github.com/nexusformat/definitions/pull/1080) | 2022-06-14 | merged | NX_COUNT was missing from the unit categories
+[#1079](https://github.com/nexusformat/definitions/pull/1079) | 2022-06-14 | merged | use unbuffered stdout for python in make files
+[#1078](https://github.com/nexusformat/definitions/pull/1078) | 2022-06-14 | merged | fix sphinx warning
+[#1074](https://github.com/nexusformat/definitions/pull/1074) | 2022-06-15 | merged | added more specific guidelines to symbols intro definition
+[#1071](https://github.com/nexusformat/definitions/pull/1071) | 2022-06-14 | merged | Use a make variable to define common python for #1072
+[#1069](https://github.com/nexusformat/definitions/pull/1069) | 2022-06-14 | merged | Fix clean target for #962
+[#1068](https://github.com/nexusformat/definitions/pull/1068) | 2022-06-15 | merged | NX_COMPLEX - Update nxdlTypes.xsd
+[#1061](https://github.com/nexusformat/definitions/pull/1061) | 2022-06-13 | merged | removed NXlog group called temperature
+[#1060](https://github.com/nexusformat/definitions/pull/1060) | 2022-06-15 | merged | Restructure presentation of python examples
+[#1055](https://github.com/nexusformat/definitions/pull/1055) | 2022-06-14 | merged | 590 nxdetector dimensions
+[#1054](https://github.com/nexusformat/definitions/pull/1054) | 2022-06-13 | closed | Update PyDev project settings
+[#1053](https://github.com/nexusformat/definitions/pull/1053) | 2022-06-13 | closed | Remove print future import
+[#1052](https://github.com/nexusformat/definitions/pull/1052) | 2022-06-13 | closed | Remove usage of the six package for #958
+[#1051](https://github.com/nexusformat/definitions/pull/1051) | 2022-06-13 | merged | Change line endings from DOS to Unix in some text file and scripts for #965
+[#1036](https://github.com/nexusformat/definitions/pull/1036) | 2022-06-02 | merged | reserve DECTRIS_ prefix
+[#1034](https://github.com/nexusformat/definitions/pull/1034) | 2022-03-15 | merged | simple typo, easily overlooked
+[#1028](https://github.com/nexusformat/definitions/pull/1028) | 2022-06-14 | merged | change category= contributed definitions
+[#1027](https://github.com/nexusformat/definitions/pull/1027) | 2022-03-08 | merged | DOC doc string all on one line
+[#1026](https://github.com/nexusformat/definitions/pull/1026) | 2022-06-15 | merged | execute CI only for the main branch
+[#1024](https://github.com/nexusformat/definitions/pull/1024) | 2022-03-08 | merged | syntax checks for pull requests
+[#1022](https://github.com/nexusformat/definitions/pull/1022) | 2022-06-14 | merged | improve description of the value of the default attribute
+[#1020](https://github.com/nexusformat/definitions/pull/1020) | 2022-06-15 | merged | Deprecate incr attribute of dimension type
+[#1019](https://github.com/nexusformat/definitions/pull/1019) | 2022-04-04 | merged | add badges for license and CI/CD
+[#1018](https://github.com/nexusformat/definitions/pull/1018) | 2022-03-08 | closed | the *default* branch is called 'main'
+[#1016](https://github.com/nexusformat/definitions/pull/1016) | 2022-03-08 | closed | Run CI only for the main branch. Run syntax check for pull requests.
+[#1015](https://github.com/nexusformat/definitions/pull/1015) | 2022-03-07 | merged | Typo in datarules.rst
+[#1009](https://github.com/nexusformat/definitions/pull/1009) | 2022-06-14 | merged | NXxpcs: add NXprocess group
+[#1008](https://github.com/nexusformat/definitions/pull/1008) | 2022-06-13 | merged | change g2 unit type to NX_DIMENSIONLESS
+[#999](https://github.com/nexusformat/definitions/pull/999) | 2022-06-16 | closed | Adding depends on
+[#998](https://github.com/nexusformat/definitions/pull/998) | 2022-06-21 | merged | mpes proposal
+[#997](https://github.com/nexusformat/definitions/pull/997) | 2022-06-21 | merged | ellipsometry proposal
+[#996](https://github.com/nexusformat/definitions/pull/996) | 2022-06-21 | merged | em proposal
+[#995](https://github.com/nexusformat/definitions/pull/995) | 2022-06-21 | merged | apm proposal
+[#994](https://github.com/nexusformat/definitions/pull/994) | 2022-06-14 | merged | add image_key to NXdetector
+[#991](https://github.com/nexusformat/definitions/pull/991) | 2022-03-04 | merged | clarify that NeXus utilities are not directly code
+[#988](https://github.com/nexusformat/definitions/pull/988) | 2022-02-28 | merged | fix name of azimuthal angle in doc string
+[#987](https://github.com/nexusformat/definitions/pull/987) | 2022-02-25 | merged | Update NXmx instrument's short_name to be optional to match NXmx source's short_name
+[#984](https://github.com/nexusformat/definitions/pull/984) | 2022-02-28 | merged | py3.7 minimum
+[#982](https://github.com/nexusformat/definitions/pull/982) | 2022-03-03 | merged | contribute NXxpcs as application definition
+[#981](https://github.com/nexusformat/definitions/pull/981) | 2022-02-08 | merged | add NX_COUNT
+[#980](https://github.com/nexusformat/definitions/pull/980) | 2022-02-25 | closed | add NX_ARBITRARY_UNITS
+[#978](https://github.com/nexusformat/definitions/pull/978) | 2022-02-07 | merged | remove `environment.yml` file
+[#977](https://github.com/nexusformat/definitions/pull/977) | 2022-02-07 | merged | repair item numbers in FAQ
+[#975](https://github.com/nexusformat/definitions/pull/975) | 2022-06-17 | merged | NXdetector/NXmx: Add countrate_correction_lookup_table
+[#974](https://github.com/nexusformat/definitions/pull/974) | 2022-06-17 | merged | Use `NX_NUMBER` for saturation/underload values
+[#973](https://github.com/nexusformat/definitions/pull/973) | 2022-02-25 | merged | Add missing s to NXtransformation
+[#971](https://github.com/nexusformat/definitions/pull/971) | 2022-06-15 | merged | ARPES: make numbers number types
+[#969](https://github.com/nexusformat/definitions/pull/969) | 2022-01-31 | merged | update copyright date (year) to 2022
+[#960](https://github.com/nexusformat/definitions/pull/960) | 2021-12-17 | merged | Remove python 3.6 from CI for #952
+[#959](https://github.com/nexusformat/definitions/pull/959) | 2022-01-31 | merged | 958 remove six usage
+[#957](https://github.com/nexusformat/definitions/pull/957) | 2022-06-20 | merged | Add a new base class to define a region for #944
+[#955](https://github.com/nexusformat/definitions/pull/955) | 2022-02-21 | merged | build & publish documentation to gh-pages from GitHub Actions workflow
+[#954](https://github.com/nexusformat/definitions/pull/954) | 2021-12-10 | closed | publish documentation to gh-pages from GitHub Actions workflow 
+[#951](https://github.com/nexusformat/definitions/pull/951) | 2021-12-13 | merged | repair workflow and make Python code compliant with py3
+[#948](https://github.com/nexusformat/definitions/pull/948) | 2021-12-08 | closed | more items that should not be added to repo
+[#941](https://github.com/nexusformat/definitions/pull/941) | 2022-06-14 | merged | NXdata: Fix type of AXISNAME_indices
+[#935](https://github.com/nexusformat/definitions/pull/935) | 2021-07-28 | merged | Suggested change to NXsource - Issue #934
+[#931](https://github.com/nexusformat/definitions/pull/931) | 2021-06-28 | merged | Fxied this by removing the link to detector number. Refs #907
+[#930](https://github.com/nexusformat/definitions/pull/930) | 2021-06-28 | merged | Fixed inconsistent time_of_flight link. #refs 908
+[#929](https://github.com/nexusformat/definitions/pull/929) | 2021-05-10 | merged | Fixed typo in link target,  refs #909
+[#927](https://github.com/nexusformat/definitions/pull/927) | 2022-06-17 | merged | Add geometry information to NXbeam for #925
+[#924](https://github.com/nexusformat/definitions/pull/924) | 2021-07-28 | merged | remove tip at bottom of every NXDL , place it on NXDL chapter page
+[#920](https://github.com/nexusformat/definitions/pull/920) | 2022-02-05 | merged | add unit vectors to translation-orientation-geometry figures
+[#917](https://github.com/nexusformat/definitions/pull/917) | 2022-01-31 | merged | in NXentry & NXsubentry, link to manual page instead of discussion
+[#915](https://github.com/nexusformat/definitions/pull/915) | 2021-07-28 | merged | Update NXDL structure graphics for #474
+[#913](https://github.com/nexusformat/definitions/pull/913) | 2022-06-13 | merged | removed NX_SPE from the definition fields enumeration list
+[#904](https://github.com/nexusformat/definitions/pull/904) | 2021-03-23 | merged | Fix spelling and whitespaces
+[#903](https://github.com/nexusformat/definitions/pull/903) | 2022-06-14 | closed | Updated the documentation of NXdetector:data Refs #590
+[#902](https://github.com/nexusformat/definitions/pull/902) | 2021-03-23 | merged | Add requirements.txt to automated build
+[#898](https://github.com/nexusformat/definitions/pull/898) | 2021-03-29 | merged | State in the manual that NX_CHAR is the default field type
+[#897](https://github.com/nexusformat/definitions/pull/897) | 2022-06-16 | closed | add depends_on and related to all component type classes
+[#896](https://github.com/nexusformat/definitions/pull/896) | 2022-06-13 | merged | Clarify NXdetector gain_setting and remove enumeration.
+[#895](https://github.com/nexusformat/definitions/pull/895) | 2021-03-23 | merged | Capitalise electric charge units
+[#893](https://github.com/nexusformat/definitions/pull/893) | 2021-03-22 | merged | remove and delete such redundant repetition
+[#891](https://github.com/nexusformat/definitions/pull/891) | 2021-03-22 | merged | Add missing exponentiation symbol to example volume units
+[#890](https://github.com/nexusformat/definitions/pull/890) | 2021-03-24 | merged | added missing type attributes for the fields variable, qx and qy fields
+[#888](https://github.com/nexusformat/definitions/pull/888) | 2021-03-23 | merged | Replace incorrect angle units with radians
+[#887](https://github.com/nexusformat/definitions/pull/887) | 2021-03-23 | merged | Clarify NXtransformations to fix #885
+[#884](https://github.com/nexusformat/definitions/pull/884) | 2021-03-22 | merged | switch repo default branch from master to main
+[#883](https://github.com/nexusformat/definitions/pull/883) | 2021-02-16 | merged | Reformat long URLs in NXmx documentation
+[#878](https://github.com/nexusformat/definitions/pull/878) | 2021-02-09 | merged | create HTML anchors for all fields, groups, attributes, and links in NXDL documentation
+[#876](https://github.com/nexusformat/definitions/pull/876) | 2021-01-02 | merged | set copyright end year to 2021
+[#873](https://github.com/nexusformat/definitions/pull/873) | 2020-12-08 | merged | Add BLUESKY_ as a reserved prefix
+[#858](https://github.com/nexusformat/definitions/pull/858) | 2022-06-24 | merged | Fix up NXBeam symbols and polarization
+
+### Issues
+
+issue | date | label(s) | title
+---  |  ---  |  ---  |  ---
+[#912](https://github.com/nexusformat/definitions/issues/912) | 2022-06-24 | documentation | Validators should warn (but accept) same spelling but wrong case of NXDL specifications.
+[#908](https://github.com/nexusformat/definitions/issues/908) | 2022-06-24 | bug, definitions, awaiting input | NXreftof: link target time_binning does not point to a valid location in the definition:
+[#907](https://github.com/nexusformat/definitions/issues/907) | 2022-06-24 | bug, definitions, awaiting input | NXtofsingle: the link target for detector_number does not point to a valid location in the definition:
+[#708](https://github.com/nexusformat/definitions/issues/708) | 2022-06-24 | task | NXBeam symbols are redundant
+[#886](https://github.com/nexusformat/definitions/issues/886) | 2022-06-23 | code camp | Documentation review
+[#949](https://github.com/nexusformat/definitions/issues/949) | 2022-06-23 | task | more items that should not be added to repo
+[#1096](https://github.com/nexusformat/definitions/issues/1096) | 2022-06-23 | task, code camp | nxdl2rst.py: Apply "black" formatter
+[#1121](https://github.com/nexusformat/definitions/issues/1121) | 2022-06-21 | task, code camp | Remove pyRestTable requirement
+[#1118](https://github.com/nexusformat/definitions/issues/1118) | 2022-06-21 | task, code camp | apply "black" formatter in utils/*.py
+[#1046](https://github.com/nexusformat/definitions/issues/1046) | 2022-06-20 |  | Is it a rule that an appdef/entry/definition must be the name of the given appdef?
+[#879](https://github.com/nexusformat/definitions/issues/879) | 2022-06-20 | documentation, code camp | nxdl2rst.py: document all the new anchors in one page
+[#944](https://github.com/nexusformat/definitions/issues/944) | 2022-06-20 | telco, code camp | Allow regions of interest to be recorded
+[#1110](https://github.com/nexusformat/definitions/issues/1110) | 2022-06-20 | documentation, code camp | Improve definitions in introduction
+[#983](https://github.com/nexusformat/definitions/issues/983) | 2022-06-20 | bug, task, code camp | nxdlTypes.xsd: Check the xs:restriction as noted
+[#1115](https://github.com/nexusformat/definitions/issues/1115) | 2022-06-20 | task, code camp | Apply "black" formatter to types2rst.py & units2rst.py
+[#1108](https://github.com/nexusformat/definitions/issues/1108) | 2022-06-20 | task, documentation, code camp | nxdl2rst.py: Table of Hypertext Anchors just needs first column
+[#1111](https://github.com/nexusformat/definitions/issues/1111) | 2022-06-20 | documentation | Add explanation for data types
+[#914](https://github.com/nexusformat/definitions/issues/914) | 2022-06-17 | definitions, nxdl-syntax, documentation | Document how to associate name of NXDL with requirements in the XML file.
+[#1103](https://github.com/nexusformat/definitions/issues/1103) | 2022-06-17 | bug, documentation, code camp | Sphinxs todo extension missing
+[#925](https://github.com/nexusformat/definitions/issues/925) | 2022-06-17 | code camp | Add geometry information to NXbeam
+[#1105](https://github.com/nexusformat/definitions/issues/1105) | 2022-06-17 | bug, documentation, code camp | nxpinhole sphinx warning
+[#1101](https://github.com/nexusformat/definitions/issues/1101) | 2022-06-17 | bug, documentation | Bug in dimensions tag to rst
+[#1093](https://github.com/nexusformat/definitions/issues/1093) | 2022-06-16 | task, code camp | Switch to Python f-string
+[#681](https://github.com/nexusformat/definitions/issues/681) | 2022-06-16 |  | Explicitly add depends_on and shape fields to all component type classes?
+[#1070](https://github.com/nexusformat/definitions/issues/1070) | 2022-06-16 |  | Second section for Python example
+[#936](https://github.com/nexusformat/definitions/issues/936) | 2022-06-16 | bug, documentation, code camp | DOC BUG: NXsample field names have shape info in the manual
+[#979](https://github.com/nexusformat/definitions/issues/979) | 2022-06-15 | code camp | BUG: display of example units is confusing
+[#972](https://github.com/nexusformat/definitions/issues/972) | 2022-06-15 | documentation | NeXus Constructor and other utilities
+[#970](https://github.com/nexusformat/definitions/issues/970) | 2022-06-15 | bug, task | NXarpes pass_energy should be a float
+[#1066](https://github.com/nexusformat/definitions/issues/1066) | 2022-06-15 | enhancement, NIAC has requested, code camp | NX_COMPLEX (a new Nexus type for complex numbers)
+[#1000](https://github.com/nexusformat/definitions/issues/1000) | 2022-06-15 | documentation, code camp | clarify use of the symbols table in a NXDL file
+[#1092](https://github.com/nexusformat/definitions/issues/1092) | 2022-06-15 | code camp | Clean up unreferenced files from the manual source
+[#963](https://github.com/nexusformat/definitions/issues/963) | 2022-06-15 | code camp | Deprecate incr tab in dimensionsType
+[#1025](https://github.com/nexusformat/definitions/issues/1025) | 2022-06-15 | task, tests | Execute CI on main branch only
+[#992](https://github.com/nexusformat/definitions/issues/992) | 2022-06-15 | documentation, code camp | Improve structure of examples chapter
+[#1001](https://github.com/nexusformat/definitions/issues/1001) | 2022-06-14 | documentation, code camp | application definition `definition` should be the name of the NXDL
+[#900](https://github.com/nexusformat/definitions/issues/900) | 2022-06-14 | question, nxdl-syntax, code camp | NXDL: Can an attribute have an enumeration?
+[#1064](https://github.com/nexusformat/definitions/issues/1064) | 2022-06-14 | question, NIAC has requested | How to require (in NXDL) a data item from a predefined set?
+[#590](https://github.com/nexusformat/definitions/issues/590) | 2022-06-14 | help wanted, code camp | NXdetector seem to require 4 dimensional data
+[#1088](https://github.com/nexusformat/definitions/issues/1088) | 2022-06-14 |  | NXspecdata gives sphinx warning
+[#1076](https://github.com/nexusformat/definitions/issues/1076) | 2022-06-14 |  | nxdl_desc: sphinx warning
+[#857](https://github.com/nexusformat/definitions/issues/857) | 2022-06-14 | definitions | delete NXspecdata
+[#1014](https://github.com/nexusformat/definitions/issues/1014) | 2022-06-14 | enhancement, nxdl-syntax, NIAC has requested, code camp | NXDL files in contributed definitions need to be assigned proper category
+[#1075](https://github.com/nexusformat/definitions/issues/1075) | 2022-06-14 |  | NXxpcs: sphinx warning
+[#1063](https://github.com/nexusformat/definitions/issues/1063) | 2022-06-14 | duplicate, question, NIAC has requested | Is 'default' attribute value an absolute reference or a relative one?
+[#1003](https://github.com/nexusformat/definitions/issues/1003) | 2022-06-14 | enhancement, documentation, code camp | @default is a step by step process instead of a direct jump (should be better documented)
+[#899](https://github.com/nexusformat/definitions/issues/899) | 2022-06-14 | task, code camp | Create a requirements.txt file for package installation in non-conda virtual environments
+[#1077](https://github.com/nexusformat/definitions/issues/1077) | 2022-06-14 |  | datarules: sphinx warning
+[#1072](https://github.com/nexusformat/definitions/issues/1072) | 2022-06-14 | code camp | Use python3 explicitly in Makefiles
+[#962](https://github.com/nexusformat/definitions/issues/962) | 2022-06-14 | bug, documentation | Make clean fails
+[#1005](https://github.com/nexusformat/definitions/issues/1005) | 2022-06-13 | task | NXxpcs: On review of the equation for g2, the units are identical in numerator and denominator.  The correct unit type for this is `NX_DIMENSIONLESS`.
+[#894](https://github.com/nexusformat/definitions/issues/894) | 2022-06-13 | code camp | Clarify gain_setting in NXdetector
+[#911](https://github.com/nexusformat/definitions/issues/911) | 2022-06-13 | bug, definitions | NXspe: specifies an invalid enumeration option of NX_SPE for the definition field
+[#910](https://github.com/nexusformat/definitions/issues/910) | 2022-06-13 | bug | "definition" element enumeration
+[#965](https://github.com/nexusformat/definitions/issues/965) | 2022-06-13 | question | CRLF line endings reported by jenkins workflow
+[#958](https://github.com/nexusformat/definitions/issues/958) | 2022-06-13 |  | Remove use of the six package
+[#993](https://github.com/nexusformat/definitions/issues/993) | 2022-06-02 | documentation | Reserve field prefix `DECTRIS_`
+[#1023](https://github.com/nexusformat/definitions/issues/1023) | 2022-03-08 | tests | Execute syntax checks on pull requests
+[#943](https://github.com/nexusformat/definitions/issues/943) | 2022-03-03 | definitions, telco | NXxpcs - proposed application definition
+[#952](https://github.com/nexusformat/definitions/issues/952) | 2022-02-28 | task, telco, documentation | Drop support for Python < 3.7
+[#921](https://github.com/nexusformat/definitions/issues/921) | 2022-02-25 | enhancement, wontfix | How to specify a field will have arbitrary units?
+[#953](https://github.com/nexusformat/definitions/issues/953) | 2022-02-21 | telco, documentation | publish documentation from GitHub Actions workflow
+[#932](https://github.com/nexusformat/definitions/issues/932) | 2022-02-08 | question, NIAC should review | What unit type to use for "counts"?
+[#956](https://github.com/nexusformat/definitions/issues/956) | 2022-02-07 | question | Is the `/environment.yml` file necessary now?
+[#976](https://github.com/nexusformat/definitions/issues/976) | 2022-02-07 | bug | BUG: question numbering restarts mid-page on the FAQ
+[#919](https://github.com/nexusformat/definitions/issues/919) | 2022-02-05 | question, documentation | user asks "Which vectors represent the x,y,z axes?"
+[#916](https://github.com/nexusformat/definitions/issues/916) | 2022-01-31 | enhancement, documentation | DOC how to find the default data - link to the manual page
+[#968](https://github.com/nexusformat/definitions/issues/968) | 2022-01-31 | high priority | update copyright date to 2022
+[#950](https://github.com/nexusformat/definitions/issues/950) | 2021-12-13 | bug | The workflow is failing, even when restarted.
+[#946](https://github.com/nexusformat/definitions/issues/946) | 2021-12-13 | bug, telco, documentation | documentation build requires python2 
+[#923](https://github.com/nexusformat/definitions/issues/923) | 2021-07-28 | bug, documentation | DOC remove *tip* at bottom of every NXDL web page
+[#909](https://github.com/nexusformat/definitions/issues/909) | 2021-05-10 | bug, definitions, awaiting input | NXtas: spelling mistake in link target or group name
+[#922](https://github.com/nexusformat/definitions/issues/922) | 2021-05-05 | documentation | Create ontology repository
+[#906](https://github.com/nexusformat/definitions/issues/906) | 2021-03-30 | invalid, definitions | invalid link targets
+[#892](https://github.com/nexusformat/definitions/issues/892) | 2021-03-29 | code camp | Explicitly state in the manual that the default field type is NX_CHAR
+[#889](https://github.com/nexusformat/definitions/issues/889) | 2021-03-25 | question, code camp | missing type attributes for fields: "variable", "qx", "qy" causing default to incorrect NX_CHAR?
+[#885](https://github.com/nexusformat/definitions/issues/885) | 2021-03-23 | code camp | Clarify what a general transformation is expected to be in NXtransformations
+[#798](https://github.com/nexusformat/definitions/issues/798) | 2021-03-22 | task, high priority | New default branch
+[#882](https://github.com/nexusformat/definitions/issues/882) | 2021-02-16 | bug, documentation | Some links are not complete as hyperlinks
+[#880](https://github.com/nexusformat/definitions/issues/880) | 2021-02-09 |  | Drop the travis-ci integration
+[#877](https://github.com/nexusformat/definitions/issues/877) | 2021-02-09 | task, definitions | multiple hyperlink targets
+[#855](https://github.com/nexusformat/definitions/issues/855) | 2021-02-09 | NIAC has requested, documentation | Technical demonstration of terminology anchors
+[#875](https://github.com/nexusformat/definitions/issues/875) | 2021-01-02 | task | update copyright date to 2021
+[#868](https://github.com/nexusformat/definitions/pull/868) | 2020-11-30 | task, high priority | Move CI from travis-ci to Github Actions
+[#483](https://github.com/nexusformat/definitions/issues/483) | 2020-10-26 |  | NXspecdata checklist
+[#828](https://github.com/nexusformat/definitions/issues/828) | 2020-10-20 | documentation | DOC: ! LaTeX Error: Too deeply nested.
+[#450](https://github.com/nexusformat/definitions/issues/450) | 2020-10-20 | enhancement, wontfix, documentation | examples of axes/AXISNAME_indices attributes
+[#821](https://github.com/nexusformat/definitions/issues/821) | 2020-10-19 |  | adjust NXsnsevent and NXsnshisto to be consistent with #634
+
+### Commits
+
+commit | date | message
+---  |  ---  |  ---
+[67c35c4](https://github.com/nexusformat/definitions/commit/67c35c4ae07fdbafedfd3cc63e9b19c3f5fe8a64) | 2022-06-24 | Update NXDL version for 2022.06 release
+[6aa17a4](https://github.com/nexusformat/definitions/commit/6aa17a42fe28758136869854c6ed3d2b662c8730) | 2022-06-24 | Merge pull request #858 from nexusformat/nxbeam_fixup
+[602cebb](https://github.com/nexusformat/definitions/commit/602cebb4f581cd59d2927bde00b67c8c17c8d620) | 2022-06-23 | Merge pull request #1123 from nexusformat/1096-nxdl2rst-black
+[afae532](https://github.com/nexusformat/definitions/commit/afae53283530ce0cd4ab4642e50dfc2f3a1c0918) | 2022-06-23 | STY #1096 black utils/
+[42ca52d](https://github.com/nexusformat/definitions/commit/42ca52d62b7e875492896ad9401f2037cf125973) | 2022-06-22 | Merge pull request #1120 from nexusformat/sanbrock-patch-1
+[ee5290f](https://github.com/nexusformat/definitions/commit/ee5290f20858fe907b89dfa8c9e8d65bbc37c7a8) | 2022-06-21 | Merge pull request #1122 from nexusformat/1121-remove-pyRestTable-requirement
+[8158814](https://github.com/nexusformat/definitions/commit/81588145d7cf31b324064dd126b26b2b9c05a52e) | 2022-06-21 | MNT #1121 remove pyRestTable requirement
+[05786ba](https://github.com/nexusformat/definitions/commit/05786ba1693eba9082366cab148193c35b47c072) | 2022-06-21 | Delete NXimage_set_em_kikuchi.yaml
+[f7ae9e4](https://github.com/nexusformat/definitions/commit/f7ae9e43ca50f5d4ef9684e87a7697cc4f78cf99) | 2022-06-21 | Merge pull request #996 from FAIRmat-Experimental/fairmat-em
+[db5b8c4](https://github.com/nexusformat/definitions/commit/db5b8c4f66f76ddb6c5d37e587cc19c692e4dad9) | 2022-06-21 | Merge pull request #995 from FAIRmat-Experimental/fairmat-apm
+[dc54c44](https://github.com/nexusformat/definitions/commit/dc54c44d34d7018edefcd8795d1efe519d52ee02) | 2022-06-21 | Merge branch 'main' into fairmat-apm
+[a333859](https://github.com/nexusformat/definitions/commit/a3338593c5408f4e4a5467183f31634f36185667) | 2022-06-21 | Merge pull request #998 from FAIRmat-Experimental/fairmat-mpes
+[961fda3](https://github.com/nexusformat/definitions/commit/961fda3e149e0781a96ca1cf161c10991613883b) | 2022-06-21 | Merge pull request #997 from FAIRmat-Experimental/fairmat-ellips
+[2ce73d6](https://github.com/nexusformat/definitions/commit/2ce73d668bce9427fbc2653f374e0d709237f6f8) | 2022-06-21 | Merge pull request #1119 from nexusformat/1118-apply-black-code-style
+[38889bd](https://github.com/nexusformat/definitions/commit/38889bd79b998462902d1af4e7db88c52010101b) | 2022-06-21 | Now converted correctly
+[ef63be6](https://github.com/nexusformat/definitions/commit/ef63be6737c65d0500a25996dd034e1741b40b45) | 2022-06-21 | New yaml2nxdl conversion
+[c887997](https://github.com/nexusformat/definitions/commit/c88799744af841f01c0dbd356f3810c2a9f16e42) | 2022-06-21 | Updates xsi:schemaLocation
+[e55b6d7](https://github.com/nexusformat/definitions/commit/e55b6d78a70202671bbf68db88c577f7dc1eb00d) | 2022-06-21 | Fixed xsi/xml schemaLocation
+[33707ab](https://github.com/nexusformat/definitions/commit/33707ab6e3dd4322ec0d25e0e1f46af3fe46e317) | 2022-06-21 | Fixed xsi/xml schemaLocation
+[20c970d](https://github.com/nexusformat/definitions/commit/20c970dceff43d98c25982348bce6f823e55a3d5) | 2022-06-20 | Additional naming symplification in NXspindisperision
+[dba2948](https://github.com/nexusformat/definitions/commit/dba2948bb93ad82a343710b42ff56d9034754d45) | 2022-06-20 | Merge pull request #1090 from nexusformat/1046_definition_doc
+[24cda4a](https://github.com/nexusformat/definitions/commit/24cda4ab191bfb748540908ff30b0e73d3678153) | 2022-06-20 | Merge pull request #1099 from nexusformat/879-document-all-anchors
+[52440a0](https://github.com/nexusformat/definitions/commit/52440a041ce16578b28944a756ff2ad692f0bb2e) | 2022-06-20 | Fixed dimensions inconsistency in NXimage_set_em_se
+[9249c83](https://github.com/nexusformat/definitions/commit/9249c83e2518212b59894876b0a544ea02399f38) | 2022-06-20 | DOC #879 restore the main focus here
+[c21a654](https://github.com/nexusformat/definitions/commit/c21a6545fc58b3535a0e1ecad8410b660db370fd) | 2022-06-20 | Merge branch 'main' into 879-document-all-anchors
+[6bb21bd](https://github.com/nexusformat/definitions/commit/6bb21bd9ec5a97cb3ce846e85dc8fab75a9454ca) | 2022-06-20 | Add a new base class to define a region for #944
+[6c3e815](https://github.com/nexusformat/definitions/commit/6c3e815ade03a9346472b54b002a8983e603c3b1) | 2022-06-20 | Make region fields more flexible
+[0669507](https://github.com/nexusformat/definitions/commit/066950778001d16ff53b76d51bbd05357d57e80d) | 2022-06-20 | Clarify text and specify expected data field shapes
+[b292a8e](https://github.com/nexusformat/definitions/commit/b292a8ef3b8b61b73b600b61b095782c13acbcd1) | 2022-06-20 | Make spelling and terminology consistent
+[5797334](https://github.com/nexusformat/definitions/commit/57973344a160124b54fa1b6e7b3878e7fe459964) | 2022-06-20 | Move new class to contributed
+[25f8d65](https://github.com/nexusformat/definitions/commit/25f8d657a6785bcdfa9a6f96f7df63d2bf316816) | 2022-06-20 | Add two examples for ROI sum and downsamples
+[575e2e4](https://github.com/nexusformat/definitions/commit/575e2e45e2b932b3d39fda16ba403c9299202f05) | 2022-06-20 | Replace bin with block to be clearer
+[bac14f0](https://github.com/nexusformat/definitions/commit/bac14f0c7b052f8815c71a2e1f004f3ef1136b52) | 2022-06-20 | Tweak parent field to be relative path, fix summary line and give examples in parent_mask and scale fields
+[20e03d8](https://github.com/nexusformat/definitions/commit/20e03d87542f2f2af178033c6efe96bebc8e0389) | 2022-06-20 | Correct scale field document to be a dividing factor
+[fa71455](https://github.com/nexusformat/definitions/commit/fa71455c6c0fc94dae5732d798a245c97b0724d9) | 2022-06-20 | Simplify scale field to be single value
+[78401a3](https://github.com/nexusformat/definitions/commit/78401a3792e1ba265070549c79e7a49e7344762e) | 2022-06-20 | Rename type to region_type to avoid name clash
+[1a289d5](https://github.com/nexusformat/definitions/commit/1a289d59dabc0e995aad258748682f0fa374e454) | 2022-06-20 | Tweak omission sentence
+[3ff7b55](https://github.com/nexusformat/definitions/commit/3ff7b553472393b2ade2f5d398d55750eaf3d0dd) | 2022-06-20 | Add full stops (periods) to last sentences in paragraphs
+[1979baf](https://github.com/nexusformat/definitions/commit/1979baf82aa6be6826d32a4ee443e4ff84d95e30) | 2022-06-20 | Remove commented out code from rebase
+[4d7192f](https://github.com/nexusformat/definitions/commit/4d7192f34fb383501c6361a71b649c335704f981) | 2022-06-20 | Merge pull request #1112 from nexusformat/1110-improve-intro-explain-links
+[0b9b4bd](https://github.com/nexusformat/definitions/commit/0b9b4bd56a46fde386e38ea7cee7aad73a1a19c0) | 2022-06-20 | Added feedback from the June2022 nexus code camp in preparation for pulling fairmat-em into NeXus 2022.06
+[0d2b8e2](https://github.com/nexusformat/definitions/commit/0d2b8e2f7adb32152745e3976c1c5f39cb10a678) | 2022-06-20 | DOC #110 concise, per review
+[6320480](https://github.com/nexusformat/definitions/commit/63204800c72153812f2ab89147b4cfa7f636d0f3) | 2022-06-20 | #1118 STY
+[3c1236e](https://github.com/nexusformat/definitions/commit/3c1236e86467a66458b6d2ff6656825006bd075e) | 2022-06-20 | Merge pull request #1109 from nexusformat/983-nxdlTypes-check-restriction
+[c7f36ba](https://github.com/nexusformat/definitions/commit/c7f36bae057baeb23d54d186293a2231cddd2df6) | 2022-06-20 | Merge pull request #1116 from nexusformat/1115-black-for-types-and-units
+[119e5c7](https://github.com/nexusformat/definitions/commit/119e5c7110f8db8c67312f1d394e5d27dc872f9a) | 2022-06-20 | Merge pull request #1114 from nexusformat/1108-list-hypertext-anchors
+[6ba2134](https://github.com/nexusformat/definitions/commit/6ba2134712b28d62269878bebc6d5ab54bb8a138) | 2022-06-20 | STY #1115
+[5dc0839](https://github.com/nexusformat/definitions/commit/5dc0839de5ad01e73ee7a248762cdce5402af6a2) | 2022-06-20 | corrected several errors
+[4fe2990](https://github.com/nexusformat/definitions/commit/4fe29900677eeb4f75a3b324444293e7be9a017d) | 2022-06-20 | MNT #1108
+[1b5d704](https://github.com/nexusformat/definitions/commit/1b5d704fbf4fcf5ccfdef449bb17558591e86163) | 2022-06-20 | Added feedback from the June2022 nexus code camp in preparation for pulling fairmat-em into NeXus 2022.06
+[e35267e](https://github.com/nexusformat/definitions/commit/e35267ebc747a77b5ba1b7d47690933531332135) | 2022-06-20 | Merge pull request #1113 from nexusformat/1111-explain-some-data-types
+[9d18791](https://github.com/nexusformat/definitions/commit/9d1879167126b1b78003607a439c41fe16812aab) | 2022-06-20 | DOC #1111
+[c3b0954](https://github.com/nexusformat/definitions/commit/c3b09543a50c94886029478c97bec24876f7e2d7) | 2022-06-20 | NXDL file after implementing suggested changes and corrected errors
+[9988d00](https://github.com/nexusformat/definitions/commit/9988d001aba846181dccd588bb14f56bb54f7e4f) | 2022-06-20 | Fixes some rst formattings for proper html output
+[5c5dbfc](https://github.com/nexusformat/definitions/commit/5c5dbfcb38d8096951ece5399f1cb9c9ace47ca9) | 2022-06-20 | Renaming of spindispersion fields + small docstring corrections
+[3b52cd1](https://github.com/nexusformat/definitions/commit/3b52cd1e9063817556958887ec4c2f70f6fa5d52) | 2022-06-19 | DOC #1111
+[00c9d82](https://github.com/nexusformat/definitions/commit/00c9d82e443b1b2a1c2a94920765e318320912b3) | 2022-06-19 | DOC #1110 Let design chapter provide the details
+[734bcd0](https://github.com/nexusformat/definitions/commit/734bcd028c2ac1b7e96614a2641b5890bfef3472) | 2022-06-19 | MNT #983
+[0f5f936](https://github.com/nexusformat/definitions/commit/0f5f936686878448323de9980af2488c5855d31c) | 2022-06-18 | DOC #879 better as footnotes here
+[e57ad4b](https://github.com/nexusformat/definitions/commit/e57ad4bb10f8ce02ff411c5fac36d0b8d3fae8b2) | 2022-06-18 | DOC #879 md to reST
+[63c2994](https://github.com/nexusformat/definitions/commit/63c2994b87b1b9362cb5336017ead6fd1203e523) | 2022-06-18 | DEV #879 remove developer override
+[f733bd4](https://github.com/nexusformat/definitions/commit/f733bd446b3e2db4dec99fb5321aed6ef4bad3ba) | 2022-06-18 | MNT #879 downloads for vocabulary files
+[a6102a6](https://github.com/nexusformat/definitions/commit/a6102a6d742f9366515a208289fc79862b4c1828) | 2022-06-18 | DOC #879 reference from NeXus classes page
+[5719dac](https://github.com/nexusformat/definitions/commit/5719dacb62fc075f32254455be8e69a94e5d42b2) | 2022-06-18 | MNT #879
+[43233d6](https://github.com/nexusformat/definitions/commit/43233d64339ddb660d3620c10a31126460bfda8e) | 2022-06-17 | Merge pull request #975 from soph-dec/add-countrate-correction-lut
+[30e3eaf](https://github.com/nexusformat/definitions/commit/30e3eaf9518a11756a19d87626a7cdbe494e5e91) | 2022-06-17 | Merge branch 'main' into nxbeam_fixup
+[211a3c0](https://github.com/nexusformat/definitions/commit/211a3c082e6fb32fdd18fc0aae1cd5460a7ee8d0) | 2022-06-17 | Merge branch 'main' into add-countrate-correction-lut
+[2bc28e8](https://github.com/nexusformat/definitions/commit/2bc28e8dd212ab49604e04b35726be0c3cc36f35) | 2022-06-17 | Merge pull request #974 from kalcutter/use-nx_number-for-saturation-underload-values
+[1cc9e1e](https://github.com/nexusformat/definitions/commit/1cc9e1e052bb7fa28aa04d3efc92b33579a94195) | 2022-06-17 | Merge branch 'main' into use-nx_number-for-saturation-underload-values
+[cf4ece1](https://github.com/nexusformat/definitions/commit/cf4ece1a84916bf243d6c1b673f565fbfdd23f7e) | 2022-06-17 | WIP #1057
+[0e39b90](https://github.com/nexusformat/definitions/commit/0e39b90044c5339c19535373cb649647abcc6a57) | 2022-06-17 | MNT #879 creates YML & JSON files
+[b1a2bbf](https://github.com/nexusformat/definitions/commit/b1a2bbfb1743c26e2b236ece1315153675c5ea2c) | 2022-06-17 | MNT #879 refactor
+[cb85515](https://github.com/nexusformat/definitions/commit/cb85515178c92b5d2d8b8ea52cdbb866bbdd39a6) | 2022-06-17 | Merge branch 'main' into 879-document-all-anchors
+[246ccbf](https://github.com/nexusformat/definitions/commit/246ccbf02216c6729744d0175994a2ebb4c81995) | 2022-06-17 | Enum fixed in NXellipsometry, now with new file
+[7bb6635](https://github.com/nexusformat/definitions/commit/7bb66356419a1508a678226a9f55ae65f1877436) | 2022-06-17 | Merge pull request #1107 from woutdenolf/fix_repodata_link
+[ff7ac26](https://github.com/nexusformat/definitions/commit/ff7ac262f8e38612d0c7a2fa34634f9d8df7c1cc) | 2022-06-17 | Document NXDL file organisation (#1100)
+[b89ee4d](https://github.com/nexusformat/definitions/commit/b89ee4d6d5ccccf0ff7cea7a394c564fe7414dc0) | 2022-06-17 | Merge pull request #1104 from woutdenolf/1103-sphinxs-todo-extension-missing
+[08ad59a](https://github.com/nexusformat/definitions/commit/08ad59a33fbabb0469dacbee06343cb0c83c5ca2) | 2022-06-17 | fix link
+[d40a7a8](https://github.com/nexusformat/definitions/commit/d40a7a82ae378c43eb9e79f172c42c6bd9674561) | 2022-06-17 | Enum fixed in NXellipsometry
+[c764ee9](https://github.com/nexusformat/definitions/commit/c764ee9012b43ac62c2a3e93042de2fcb27952dd) | 2022-06-17 | Add geometry information to NXbeam for #925
+[539f98f](https://github.com/nexusformat/definitions/commit/539f98f5fbf5442590752767b92d36e5b029288f) | 2022-06-17 | Add a reference plane field
+[ce57c90](https://github.com/nexusformat/definitions/commit/ce57c900e9b9d5ee9a9f3999afa1bd46d80c9dd5) | 2022-06-17 | Generalize wording to beamline component
+[f31bcf1](https://github.com/nexusformat/definitions/commit/f31bcf17d48eb2099a38ab521715d811ffca9c19) | 2022-06-17 | Update depends_on to explain importance of beam direction in McStas coordinate system
+[260e85b](https://github.com/nexusformat/definitions/commit/260e85b349151d08b076110ec29613e58c3a0fd7) | 2022-06-17 | add todo show option (commented)
+[3634ed1](https://github.com/nexusformat/definitions/commit/3634ed1c8fb6e09abd61b9f08b3fb95a6d7b11a7) | 2022-06-17 | WIP #879
+[021cdb1](https://github.com/nexusformat/definitions/commit/021cdb1e8363451f8e2841efcbcb65f4f4d5e9a4) | 2022-06-17 | Fixes wrong pipe intendation
+[c1c6e42](https://github.com/nexusformat/definitions/commit/c1c6e427832efa39fe5f2f7e84367819cd0a5629) | 2022-06-17 | Merge pull request #1106 from nexusformat/1105-nxpinhole-sphinx-warning
+[c840eb5](https://github.com/nexusformat/definitions/commit/c840eb50ecc806c3c7bc80595a8049f2cabf377a) | 2022-06-17 | Merge pull request #1102 from woutdenolf/1101-bug-in-dimensions-tag-to-rst
+[c20fd5a](https://github.com/nexusformat/definitions/commit/c20fd5a49bade6d9200a42a0c7a1b4b0cbdf5bde) | 2022-06-17 | calibration_start inconsistent format and check in one NXsubentry there is an enumeration line 374
+[1ec274d](https://github.com/nexusformat/definitions/commit/1ec274dfd396c0adcd775642a6bb3eba104bff67) | 2022-06-17 | added NXmanufacturer to mpes proposal
+[253e53a](https://github.com/nexusformat/definitions/commit/253e53ae76adec92cfe7e2af067ef25e476de3a4) | 2022-06-17 | additional base classes referred to in NXapm
+[4d0c221](https://github.com/nexusformat/definitions/commit/4d0c221b32640762ba9cafb0943f5323973bd754) | 2022-06-17 | nexus code camp 2022 em proposal
+[8e79a53](https://github.com/nexusformat/definitions/commit/8e79a53b771921e9e8defa32897962557a7f3280) | 2022-06-17 | nexus code camp 2022 apm proposal
+[ed6f9fe](https://github.com/nexusformat/definitions/commit/ed6f9fef29a1df54ec779ed0da2a81078320a890) | 2022-06-17 | REQ #1099 require pyyaml, drop 1 channel
+[5ad2e34](https://github.com/nexusformat/definitions/commit/5ad2e3449157a1aacea2bb763e56f774c91813ea) | 2022-06-17 | Renames NXlens to NXlens_em
+[27bb5eb](https://github.com/nexusformat/definitions/commit/27bb5ebbc0f429471497402f974f872b033ccf04) | 2022-06-17 | Removes appended base classes
+[e8ca7d9](https://github.com/nexusformat/definitions/commit/e8ca7d956df96663bb2eea6ecbf9b55794b66387) | 2022-06-17 | Merge branch 'main' into 879-document-all-anchors
+[f2907ca](https://github.com/nexusformat/definitions/commit/f2907cad6ae86b84224cbe8cc13cb226f3ca42cb) | 2022-06-17 | `else` not needed
+[9c1f654](https://github.com/nexusformat/definitions/commit/9c1f6543f9eb689bf148edbfd1b7cf725256ce49) | 2022-06-17 | FIX nexusformat#997
+[2a759c1](https://github.com/nexusformat/definitions/commit/2a759c140faad0a985c418a91ca265180b4c1522) | 2022-06-17 | remove duplicate group from NXpinhole
+[c79dc66](https://github.com/nexusformat/definitions/commit/c79dc6666e6bf68f2733b8a36bdbce0b97a7ad3f) | 2022-06-17 | fix content block warning
+[fb93749](https://github.com/nexusformat/definitions/commit/fb9374980beb66aaca966b491f2cdef397eea606) | 2022-06-17 | add sphinx todo extension
+[7c01439](https://github.com/nexusformat/definitions/commit/7c01439811421e8c942c6cf355122b2b77141bd7) | 2022-06-17 | mpes proposal: changes from review and discussions
+[b5bac73](https://github.com/nexusformat/definitions/commit/b5bac73a143400b6eadfe4bbf61d6d150f5492f9) | 2022-06-17 | Fix rank bug + add checks
+[ea7d5c4](https://github.com/nexusformat/definitions/commit/ea7d5c4a81001eaf5d7baa536fea888188b0d796) | 2022-06-16 | refactor nxdl2rst.py to use Python f-strings (#1098)
+[d80d071](https://github.com/nexusformat/definitions/commit/d80d07107c251a8f9fb091de34ed96c687eb6a65) | 2022-06-16 | Merge pull request #1097 from nexusformat/fix-partial-cleaning
+[b4ac23a](https://github.com/nexusformat/definitions/commit/b4ac23af77149f75537eb3ec6ab50a8f82404676) | 2022-06-16 | Merge pull request #1091 from nexusformat/depends_on_combo
+[b85120b](https://github.com/nexusformat/definitions/commit/b85120b0997598db51728d4fba1e56ba4bec8b4f) | 2022-06-16 | WIP #879 collect all anchors
+[39b8a01](https://github.com/nexusformat/definitions/commit/39b8a01c82110789837eb865a1c84d423384a0b1) | 2022-06-16 | Fix Makefiles to clean up properly
+[aa4b92e](https://github.com/nexusformat/definitions/commit/aa4b92ef03d12ab7749d8e755bfe6bd02dc69e0d) | 2022-06-16 | Merge pull request #1086 from woutdenolf/936-doc-bug-nxsample-field-names-have-shape-info-in-the-manual
+[2b4ffb8](https://github.com/nexusformat/definitions/commit/2b4ffb80ad628796f2eca50bb3ae726d7a942ffe) | 2022-06-16 | Update NXtransformations.nxdl.xml
+[03aabfb](https://github.com/nexusformat/definitions/commit/03aabfb1eb1bf127ba21b66f138e70a5bcd47c43) | 2022-06-15 | Merge pull request #1095 from nexusformat/979-units-example
+[be57833](https://github.com/nexusformat/definitions/commit/be57833914b95aa623c9c6c721eafc84c0d6c5ae) | 2022-06-15 | Add NXoff_geometry to the base classes it was missing from
+[5833e80](https://github.com/nexusformat/definitions/commit/5833e80c2c0123c84feafcb40ec85677cf5337fe) | 2022-06-15 | adjust string for examples so they appear on new lines
+[cce7805](https://github.com/nexusformat/definitions/commit/cce78059d78b74f5f794c28a7ca522ae717ce798) | 2022-06-15 | Merge pull request #1081 from nexusformat/NIAC126-app-def-mult-entries
+[918df5e](https://github.com/nexusformat/definitions/commit/918df5e60130e8c1d8c5d3a6b2c2eec0128533c1) | 2022-06-15 | Merge pull request #1085 from nexusformat/972-add-utilities
+[4a587fe](https://github.com/nexusformat/definitions/commit/4a587fe546d96b65011ff2bab5ce8729bd55c809) | 2022-06-15 | Merge pull request #971 from nexusformat/970-arpes-number-types
+[eb71bad](https://github.com/nexusformat/definitions/commit/eb71bad34bc2fdca280963d92a593a97410ad356) | 2022-06-15 | Merge pull request #1074 from nexusformat/1000_symbol_table_doc
+[ce7151f](https://github.com/nexusformat/definitions/commit/ce7151f2f5b9da8de983117cf88506bc37e96829) | 2022-06-15 | DOC #1085 deeper description
+[8b3c4bf](https://github.com/nexusformat/definitions/commit/8b3c4bf13fec79e025be5f4f701d9d039f04af4c) | 2022-06-15 | DOC #1000 indentation
+[c50e4e0](https://github.com/nexusformat/definitions/commit/c50e4e0c8299c501bbbd4dce3e947b38544712e9) | 2022-06-15 | DOC #1000 rst formatting
+[ca6308d](https://github.com/nexusformat/definitions/commit/ca6308d4739d6eb17e31f48c409a2946665996fe) | 2022-06-15 | Merge pull request #1094 from nexusformat/1092-clean-up-unused-files
+[9371bf1](https://github.com/nexusformat/definitions/commit/9371bf1d3b822727a60eebd85f4f00a1541c3e36) | 2022-06-15 | Merge pull request #1020 from nexusformat/963-deprecate-incr-attr
+[6313b67](https://github.com/nexusformat/definitions/commit/6313b67885f4838f51c3def0bd30a18b27da8873) | 2022-06-15 | Clean up unreferenced files for #1092
+[1a0f06e](https://github.com/nexusformat/definitions/commit/1a0f06e0ec60a0e5f970a2c6ef4cf92d768b18f9) | 2022-06-15 | Merge pull request #1026 from woutdenolf/ci_on_pull_main_branch_only
+[5db6a92](https://github.com/nexusformat/definitions/commit/5db6a92ebe0631024c3e35a1aa7e17d01a6a725e) | 2022-06-15 | Run CI only for changes in the main branch or a branch with a pull request to the main branch
+[c93d60b](https://github.com/nexusformat/definitions/commit/c93d60b8c1fa729d6f321f57dc8d1acf910f6e6a) | 2022-06-15 | put rank/dimensions after type and befire units
+[dfa36d1](https://github.com/nexusformat/definitions/commit/dfa36d1d788cd48ad49366500354be890a3eb5f9) | 2022-06-15 | Merge pull request #1060 from woutdenolf/issue_90_restructure_python_examples
+[13f4209](https://github.com/nexusformat/definitions/commit/13f420976b4877dde2130217acd3b30ad8056fa4) | 2022-06-15 | ref means the rank and dimensions are equal
+[cb6c98d](https://github.com/nexusformat/definitions/commit/cb6c98dfa10a35ab132f6f8038e5def33dd31ef7) | 2022-06-15 | fix bug in h5py example scripts
+[d143646](https://github.com/nexusformat/definitions/commit/d1436469aa81f6ee593206b3fb33233648a7e1d4) | 2022-06-15 | add space after dimensions
+[536d57e](https://github.com/nexusformat/definitions/commit/536d57ed69b9f76e3ff02b975af31c1c406caf7f) | 2022-06-15 | improve the 'dimensions' tag rst rendering
+[d74583a](https://github.com/nexusformat/definitions/commit/d74583ad6dcb35fb834ceab25508a909db77b0bb) | 2022-06-15 | fixup title
+[942da92](https://github.com/nexusformat/definitions/commit/942da921e0ea97827a9acad0a1fac4847ef8efdc) | 2022-06-15 | add silx tool
+[a22134f](https://github.com/nexusformat/definitions/commit/a22134f87114c2b82f529855d888ec31dbf74a36) | 2022-06-15 | not relevant
+[933d869](https://github.com/nexusformat/definitions/commit/933d869170e6e3f44267f316e68ececfc7ef5f3f) | 2022-06-15 | move nexpy plotting from the coding examples to the visualization examples
+[9a9ebf6](https://github.com/nexusformat/definitions/commit/9a9ebf6dfc8b9ec14da96360f3f7d4a1e69b5ad4) | 2022-06-15 | the epics example is using both h5py and nexusformat so don't put it in h5py
+[c9c01dd](https://github.com/nexusformat/definitions/commit/c9c01dd2baf4d593aa16e38637201fe6d45d0907) | 2022-06-15 | Treat NAPI code examples like any other code example.
+[132d4e3](https://github.com/nexusformat/definitions/commit/132d4e34acf7df28dab749866c0ba214bb3020d4) | 2022-06-15 | fix code example
+[4337d72](https://github.com/nexusformat/definitions/commit/4337d7270fcddfa6e146ebb017a2a37dbc330f73) | 2022-06-15 | better way to remove punx header
+[97280eb](https://github.com/nexusformat/definitions/commit/97280ebf96f00c239a236d56b6cc853cd19d7f43) | 2022-06-15 | fix bug
+[2eebbdd](https://github.com/nexusformat/definitions/commit/2eebbdd33ba38ea18489631425f8146520ed48a2) | 2022-06-15 | fix bugs
+[574220e](https://github.com/nexusformat/definitions/commit/574220e8f9ab734668503dc6ee6c98ff18a46c2c) | 2022-06-15 | add links to the exampledata repo
+[b9d4b88](https://github.com/nexusformat/definitions/commit/b9d4b88e9c9787d892b9a8a7271c96334583c7c5) | 2022-06-15 | normalize indices
+[5cd586e](https://github.com/nexusformat/definitions/commit/5cd586e53d3812074ecc2a793bf36567c3a6ee4c) | 2022-06-15 | stable links to the exampledata repository
+[8f48a23](https://github.com/nexusformat/definitions/commit/8f48a235f5703ecd763f3efc9b10ee88d94a934e) | 2022-06-15 | not all instrument examples are code examples
+[0aba057](https://github.com/nexusformat/definitions/commit/0aba0574bd0ffc2d909a06e8191dd61f843a118a) | 2022-06-15 | improved python code
+[1b882ca](https://github.com/nexusformat/definitions/commit/1b882ca7961864fdcc2d8670cd342974e4fd92f1) | 2022-06-15 | Restructure python examples
+[840866e](https://github.com/nexusformat/definitions/commit/840866e6a9df72940bae4c0b86348941d8897ada) | 2022-06-15 | re-run create_data.sh
+[0046e76](https://github.com/nexusformat/definitions/commit/0046e76eccf47ed596c3049208ff661b2c032950) | 2022-06-15 | add epics to python examples while keeping a link in the code examples
+[7b92b6c](https://github.com/nexusformat/definitions/commit/7b92b6c3ae199a6103b31801194a0c420510c09b) | 2022-06-15 | add nexpy and more consistent titles
+[2bb99a4](https://github.com/nexusformat/definitions/commit/2bb99a43e5aa6a10e098d2e233d42993b40f7988) | 2022-06-15 | Merge pull request #1068 from nexusformat/1056-NX_COMPLEX
+[13bafd9](https://github.com/nexusformat/definitions/commit/13bafd9bd0b5646955920719357152a1f49c9a39) | 2022-06-15 | Whitespace
+[5a9aa68](https://github.com/nexusformat/definitions/commit/5a9aa68d10171bfef43c1b4fb6fbcf49ddf3763d) | 2022-06-15 | Typo
+[54674f2](https://github.com/nexusformat/definitions/commit/54674f25b3101e27dfa1388086831c3b72d1cdbe) | 2022-06-15 | Put back name="geometry" and fix a typo
+[a216aa5](https://github.com/nexusformat/definitions/commit/a216aa5142f089e6f95797661e990be6914315dc) | 2022-06-15 | Merge pull requests together
+[675bff7](https://github.com/nexusformat/definitions/commit/675bff7f1f3e9075d169866621a1ab9e63a08e6c) | 2022-06-14 | Merge branches
+[46eea58](https://github.com/nexusformat/definitions/commit/46eea58e17bbd62eabeca9f8d4c4fcae8039bd2f) | 2022-06-14 | Merge branch 'adding_depends_on' into depends_on_combo
+[2124a99](https://github.com/nexusformat/definitions/commit/2124a99f2e7fedcc4fca6bb0131730eae0bbec8a) | 2022-06-14 | Merge branch 'main' into 1046_definition_doc
+[0399ffc](https://github.com/nexusformat/definitions/commit/0399ffceb5ac59bb24eebaac63e178402b917428) | 2022-06-14 | Merge pull request #1089 from nexusformat/1001-name-attr
+[fc0b99e](https://github.com/nexusformat/definitions/commit/fc0b99e04e4cd15776cbdf89c51f910011e542ad) | 2022-06-14 | added more specific language for the definition fields required value
+[cc6670d](https://github.com/nexusformat/definitions/commit/cc6670d949d0857719396811327f99221973f649) | 2022-06-14 | add depends_on with the appropriate reference location explained
+[48f02da](https://github.com/nexusformat/definitions/commit/48f02da8f161350daff356dc917a030d55f082a3) | 2022-06-14 | fix white space
+[f872787](https://github.com/nexusformat/definitions/commit/f8727871f5c16fe9561172e515719ae3ece1fd68) | 2022-06-14 | fix white space in vi
+[b5ed52b](https://github.com/nexusformat/definitions/commit/b5ed52b1edac60b4e8ccddcb376d569f0e52cdfb) | 2022-06-14 | Intermediate step in the process of having each beam line component have a depends_on field and
+[328707c](https://github.com/nexusformat/definitions/commit/328707c38bba5bd062a54160dbcc149cd37b1ed0) | 2022-06-14 | Completed adding NXtransformations, depends_on and NXoff_geometry to all base classes
+[5d2aff7](https://github.com/nexusformat/definitions/commit/5d2aff74b3d33da4c30889ee9ef0d75ff8db2ff8) | 2022-06-14 | Trying to fix NXDL validation problems...
+[ac7e07b](https://github.com/nexusformat/definitions/commit/ac7e07bdcaa374e6facd8b6d6f6e02c9a9be912a) | 2022-06-14 | Applied requested changes from the first round of comments
+[21dc759](https://github.com/nexusformat/definitions/commit/21dc759a0af9b95c14dc11cb18b3e379e5df8a52) | 2022-06-14 | Revert many of the deprectaions of fields related to positioning beamline components
+[d0dd4e1](https://github.com/nexusformat/definitions/commit/d0dd4e1fe37de88db360e26b597b77eb44da0e4b) | 2022-06-14 | For new transformation groups, don't specify a required name
+[c86e14b](https://github.com/nexusformat/definitions/commit/c86e14b458376e43ffa129c31e06be97c82d2110) | 2022-06-14 | Revert addition of new fields to NXtranformations
+[842fc76](https://github.com/nexusformat/definitions/commit/842fc7652ba6c65f5a48f0c3490182dbc0538158) | 2022-06-14 | Whitespace
+[21b8f8f](https://github.com/nexusformat/definitions/commit/21b8f8f1f33b27fad06666540b1da47d24a41289) | 2022-06-14 | added statement to name attribute of definition group that it is case sensitive
+[7c3eeeb](https://github.com/nexusformat/definitions/commit/7c3eeeb0ba352a19bdf425ba228c96e25eb5acc5) | 2022-06-14 | Particle energy description Suggestions from @benajamin
+[3460a4a](https://github.com/nexusformat/definitions/commit/3460a4aaed0cb79bfaafa6dd068df79c8c6a08bc) | 2022-06-14 | Whitespace
+[fc1d9b6](https://github.com/nexusformat/definitions/commit/fc1d9b64d266175deca5d2f941133909aeee07be) | 2022-06-14 | Fix <> signs
+[c6e34c0](https://github.com/nexusformat/definitions/commit/c6e34c0381c73c7f34de088ad430260d016c58a7) | 2022-06-14 | Merge branch 'main' into nxbeam_fixup
+[96aad4c](https://github.com/nexusformat/definitions/commit/96aad4c6ad880e69d92b0c81971902baed846d51) | 2022-06-14 | Merge pull request #1055 from nexusformat/590-nxdetector-dimensions
+[b5e27a1](https://github.com/nexusformat/definitions/commit/b5e27a15252d76e591bab43fa208225e86e5b995) | 2022-06-14 | changes made as per Pete's comments regarding formatting and validItemLink
+[fe43b97](https://github.com/nexusformat/definitions/commit/fe43b97fc7ba2d61fc6d4bd277f43b4fb728a56f) | 2022-06-14 | Further clarify sign conventions
+[278db28](https://github.com/nexusformat/definitions/commit/278db2863d172dafa0694916f4949bf00d1b8fd4) | 2022-06-14 | Merge pull request #1079 from woutdenolf/1076-nxdl_desc-sphinx-warning
+[ffa3198](https://github.com/nexusformat/definitions/commit/ffa3198614bdc8348fb85966ca6e360506c581f1) | 2022-06-14 | Merge pull request #994 from nexusformat/image_key
+[d7b3e1c](https://github.com/nexusformat/definitions/commit/d7b3e1ca6b7fc217c79e62ad04172f9710d9e44e) | 2022-06-14 | Merge pull request #1083 from nexusformat/857-delete-NXspecdata
+[2e4dc8c](https://github.com/nexusformat/definitions/commit/2e4dc8c1a8f8c55626a6aa06486830c4e319833e) | 2022-06-14 | Merge branch 'main' into 857-delete-NXspecdata
+[99d93a3](https://github.com/nexusformat/definitions/commit/99d93a3aa4a1494a94317bc6831315a8a79ab5b0) | 2022-06-14 | add further pointers to higher-dimensional detectors
+[c93134d](https://github.com/nexusformat/definitions/commit/c93134d042e40322cac1fa24b8a73388c6287daa) | 2022-06-14 | Pull in text from #903
+[c8084b5](https://github.com/nexusformat/definitions/commit/c8084b5e5a7c6bed83111c9944ce937d29587aec) | 2022-06-14 | plural use of units
+[63622f4](https://github.com/nexusformat/definitions/commit/63622f4e6738c528f21e17f60269b9d3e1b65785) | 2022-06-14 | fixing indentation
+[83ccc08](https://github.com/nexusformat/definitions/commit/83ccc08675ac1ac7252b9523a322c227fc58c198) | 2022-06-14 | Merge pull request #1009 from nexusformat/1006-NXxpcs-needs-NXprocess-group
+[2c775fe](https://github.com/nexusformat/definitions/commit/2c775fefad7f185b79d3cc9f42c9552ddf2191cb) | 2022-06-14 | Merge pull request #1028 from nexusformat/1014-contributed-category
+[0fb30df](https://github.com/nexusformat/definitions/commit/0fb30df7debf6c0061ffa62a655ce565fb5fa9ef) | 2022-06-14 | Merge pull request #1080 from woutdenolf/1075-nxxpcs-sphinx-warning
+[416277c](https://github.com/nexusformat/definitions/commit/416277c00dd464be7bde23875e191fd7b897e605) | 2022-06-14 | add NeXus Constructor and nxdl_to_hdf5.py
+[32ef6ec](https://github.com/nexusformat/definitions/commit/32ef6ec20c7402cc67f4a99c1cf2835702da502c) | 2022-06-14 | MNT #1014 per CI
+[2fba9fc](https://github.com/nexusformat/definitions/commit/2fba9fc1b12480518925edd124ef993bc30297a7) | 2022-06-14 | MNT #857
+[7b852c2](https://github.com/nexusformat/definitions/commit/7b852c29d483086f89f4fc0b45c429110e1f02cd) | 2022-06-14 | MNT #1028 restore NXspecdata for now
+[ed064a1](https://github.com/nexusformat/definitions/commit/ed064a1d983eb27242591440f67fe9dc1c673d27) | 2022-06-14 | Merge pull request #941 from soph-dec/nxdata-axisname-indices-fix-type
+[e045360](https://github.com/nexusformat/definitions/commit/e045360b4965459e17095e947e764fa56ebbf460) | 2022-06-14 | Merge pull request #1022 from nexusformat/1003-default-attribute-value
+[524b324](https://github.com/nexusformat/definitions/commit/524b324557617fa00712bc87f3f3a2e876030e4c) | 2022-06-14 | Appdefs cannot force NXentry usage but can advise
+[50bbd2c](https://github.com/nexusformat/definitions/commit/50bbd2c6ef3ddd36e761bd6ab943af84e975f10e) | 2022-06-14 | NX_COUNT was missing from the unit categories
+[796135b](https://github.com/nexusformat/definitions/commit/796135bdf011bf4e7400bff8ec54d34b6efbbe6a) | 2022-06-14 | Merge pull request #1078 from woutdenolf/1077-datarules-sphinx-warning
+[be9e931](https://github.com/nexusformat/definitions/commit/be9e931a24277f1d9738cb2793e23ec606c8c4d1) | 2022-06-14 | use unbuffered stdout for python in make files
+[6e94da9](https://github.com/nexusformat/definitions/commit/6e94da95ba750b5af8e63428c0b569527a28399d) | 2022-06-14 | fix sphinx warning
+[06d52e2](https://github.com/nexusformat/definitions/commit/06d52e256d6445f61116dc66e8140a3f2cfa6d3d) | 2022-06-14 | try to fix cross-reference
+[c45a025](https://github.com/nexusformat/definitions/commit/c45a025edb7ae72fdeee6d05d0bcb4f06b81cf74) | 2022-06-14 | Add empty line to hopefully fix cross-references
+[10d8224](https://github.com/nexusformat/definitions/commit/10d8224dc4f0bf876a35419d89968b4795a1db0e) | 2022-06-14 | provide file_time in ISO format
+[22fab42](https://github.com/nexusformat/definitions/commit/22fab4205dc65f1b6fee5c5035e0119da4c0619f) | 2022-06-14 | Use a make variable to define common python
+[315412e](https://github.com/nexusformat/definitions/commit/315412eaea2354052d6a1b56ba6dc5c81a81ea3f) | 2022-06-14 | Fix clean target for #962
+[6c159c6](https://github.com/nexusformat/definitions/commit/6c159c6f7cad1ba4799a033a15bdd5ef916ecf45) | 2022-06-13 | Merge branch 'main' into 1003-default-attribute-value
+[e2c3cc0](https://github.com/nexusformat/definitions/commit/e2c3cc0c2fd3111c15fc6d098b982be1cfe24af0) | 2022-06-13 | Whitespace fix
+[297e04e](https://github.com/nexusformat/definitions/commit/297e04e4cba8ad11a34dc45c6ad5607207738388) | 2022-06-13 | More fully specify stokes parameters, and remove verbose description from NXmx (cite NXbeam instead)
+[9e026cb](https://github.com/nexusformat/definitions/commit/9e026cb09f69297506864edb1b8d8295f4cf4557) | 2022-06-13 | MNT #1056 documentation builds now
+[b5df68e](https://github.com/nexusformat/definitions/commit/b5df68e32f422043dc22e75e35235d0bd38082e7) | 2022-06-13 | ENH #1056 first working case?
+[56f14ed](https://github.com/nexusformat/definitions/commit/56f14edb02cf2d4f3ae8adbd369824097fc4932e) | 2022-06-13 | fix indentation
+[2fce00f](https://github.com/nexusformat/definitions/commit/2fce00f1825d327e60d183962717d63b527d25ec) | 2022-06-13 | MNT #1056 add a restriction
+[3f17cdc](https://github.com/nexusformat/definitions/commit/3f17cdc69c3886801c577dbadbc79fca627e89e5) | 2022-06-13 | MNT #1068 try xs:list
+[ee1e27d](https://github.com/nexusformat/definitions/commit/ee1e27d3eb9cc1b094cd25a632143b56c62c12e6) | 2022-06-13 | replace "<" with "&lt;"
+[757993b](https://github.com/nexusformat/definitions/commit/757993bc6936a5fb492963632ffedf79030aeb09) | 2022-06-13 | replace "<" with "&lt;"
+[01d0a25](https://github.com/nexusformat/definitions/commit/01d0a25a5737c091f2b2e315f7e11551240d5ffd) | 2022-06-13 | replace "<" with "&lt;"
+[4a6eabc](https://github.com/nexusformat/definitions/commit/4a6eabc881a5d03b662b9414cc92f8fadb876a27) | 2022-06-13 | replace '<' with '&lt;'
+[5885430](https://github.com/nexusformat/definitions/commit/588543048b53cfb91538a672ab2b4c92e292a83e) | 2022-06-13 | fix indentation
+[dafdd90](https://github.com/nexusformat/definitions/commit/dafdd90730822149e6033c24f552a992dbecba8b) | 2022-06-13 | typo
+[39903b9](https://github.com/nexusformat/definitions/commit/39903b93e74d996b3292e70e13960c3273776273) | 2022-06-13 | Fixes from code review
+[0c86f83](https://github.com/nexusformat/definitions/commit/0c86f8316fc2a9ebe63054e96d6e2e7173a4a8cd) | 2022-06-13 | DOC #1003 similar wording
+[2c00bf4](https://github.com/nexusformat/definitions/commit/2c00bf49238832474dc2faebacc349e149099ef8) | 2022-06-13 | implement suggestions;  new defs from complexType to simpleType
+[67c4ea7](https://github.com/nexusformat/definitions/commit/67c4ea77b11d091b0d74c37df147212eb6b695f1) | 2022-06-13 | DOC #1003 per review suggestion
+[2106468](https://github.com/nexusformat/definitions/commit/2106468c3f1ec53c3893611b76331ae1855d7087) | 2022-06-13 | DOC #1003 per review
+[4c5d50e](https://github.com/nexusformat/definitions/commit/4c5d50e1ff1295c542e02e933a24be40042fd88c) | 2022-06-13 | DOC #1033 consistent with 3368cb2
+[cdc4065](https://github.com/nexusformat/definitions/commit/cdc40658e7bcb357c3ee411fb92cc0e13d904aec) | 2022-06-13 | DOC #1003  "field", not "dataset"
+[7cc7bd6](https://github.com/nexusformat/definitions/commit/7cc7bd672613bd24dbdeb39465050d32b3d9ac25) | 2022-06-13 | DOC #1003 remove HDF nomenclature
+[bd542ce](https://github.com/nexusformat/definitions/commit/bd542ce71e02e1d91784a7c301a451dcc8c5286e) | 2022-06-13 | DOC #1003 revise Python example with while loop
+[727a597](https://github.com/nexusformat/definitions/commit/727a5975b2b4c6921451df5cab02f3da7e2aa874) | 2022-06-13 | added more pecific guidelines to symbols intro definition
+[5636d91](https://github.com/nexusformat/definitions/commit/5636d9103094193ef0d866c4e7fbd0fbfa8a9dc7) | 2022-06-13 | DOC #1003 add TODO to example code
+[f7b1004](https://github.com/nexusformat/definitions/commit/f7b1004ba54f00233fd05faf950d08158d532da0) | 2022-06-13 | DOC #1003 soften the "must"
+[3368cb2](https://github.com/nexusformat/definitions/commit/3368cb29d562e817d34f70348cdc56a4350b8f88) | 2022-06-13 | DOC #1003 default attribute
+[0defebf](https://github.com/nexusformat/definitions/commit/0defebfab0a9fb05add49b6ab7eba3b39aa27b69) | 2022-06-13 | Merge pull request #1061 from nexusformat/1037_duplicate_temp_flds
+[ba5377f](https://github.com/nexusformat/definitions/commit/ba5377f65f4883439e74adfbb5df4295cb44d247) | 2022-06-13 | Merge pull request #1008 from nexusformat/1005-NXxpcs-g2-units
+[13a2f57](https://github.com/nexusformat/definitions/commit/13a2f576b67df481252cf36f38727ace6614dc46) | 2022-06-13 | DOC #1022
+[1efe38d](https://github.com/nexusformat/definitions/commit/1efe38d279734293effd634d8ba9709ad72864c5) | 2022-06-13 | Update nxdlTypes.xsd
+[1d4db47](https://github.com/nexusformat/definitions/commit/1d4db47b13c8c7d5fdd2f18bd0670de27a8aeef1) | 2022-06-13 | removed NXlog group called temperature
+[2f011dc](https://github.com/nexusformat/definitions/commit/2f011dc0b86ac86b921970db09ab053bb9dba176) | 2022-06-13 | remove tabs to fix indentation
+[addf782](https://github.com/nexusformat/definitions/commit/addf7825f8c98f9dbeb1657d85b3ed63f23fa421) | 2022-06-13 | fix indenting
+[5798a56](https://github.com/nexusformat/definitions/commit/5798a565b7ee503ae8432492257b7e8f8670992e) | 2022-06-13 | Merge pull request #896 from nexusformat/gain_settings_fix
+[d4b290c](https://github.com/nexusformat/definitions/commit/d4b290c854e28155effc9dd40c22694246f4ae5d) | 2022-06-13 | reorder tags
+[c5f7147](https://github.com/nexusformat/definitions/commit/c5f714734975b94ae3841487b302e39aa3e1db61) | 2022-06-13 | DOC #894 additional from merge conflict
+[3f3af74](https://github.com/nexusformat/definitions/commit/3f3af74b792ec6078eada2513f52354042e53e68) | 2022-06-13 | Merge branch 'main' into gain_settings_fix
+[c8fc326](https://github.com/nexusformat/definitions/commit/c8fc32682b6a0bc19adc58719e339efe980ed08f) | 2022-06-13 | DOC #896 remove period here
+[f37bf15](https://github.com/nexusformat/definitions/commit/f37bf158f179db44aae6480a00fe2c8c592a806d) | 2022-06-13 | Merge branch 'gain_settings_fix' of https://github.com/nexusformat/definitions into gain_settings_fix
+[691c10b](https://github.com/nexusformat/definitions/commit/691c10b086f5df1039abbfbcbce2b8bc2aaa883e) | 2022-06-13 | DOC #896 per review
+[a4861b5](https://github.com/nexusformat/definitions/commit/a4861b5a157b984ff45b9466e718b034908fb594) | 2022-06-13 | improve list
+[727ade7](https://github.com/nexusformat/definitions/commit/727ade720544327ad6133b413796b95b0e80b7a0) | 2022-06-13 | Merge pull request #913 from nexusformat/911-remove-invalid-enum-string
