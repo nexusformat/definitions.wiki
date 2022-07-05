@@ -25,24 +25,24 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 2. resolve issues for milestone
    - close or reassign to different milestone(s)
 2. announce that new release is forthcoming via `nexus@nexusformat.org`
-2. Change the version in the `NXDL_VERSION` file (such as `v2018.4`)
-2. Commit the changes into the repository and note the GitHub commit code (SHA)
-2. Create a tag from that commit using the same version string (such as `v2018.4`)
-2. Create a release from that tag using the same version string (such as `v2018.4`) - Very important not to use whitespace in the tag or release name!
+2. change the version in the `NXDL_VERSION` file (such as `v2018.4`)
+2. commit the changes into the repository and note the GitHub commit code (SHA)
+2. create a tag from that commit using the same version string (such as `v2018.4`)
+2. create a release from that tag using the same version string (such as `v2018.4`) - Very important not to use whitespace in the tag or release name!
 2. generate new wiki page for the release notes
    - use `utils/create_release_notes.py` script
 2. reference new release notes on master page: 
    https://github.com/nexusformat/definitions/wiki/Release-Notes 
    (newest release first)
-2. Build a PDF version of the (new version of the) manual
+2. build a PDF version of the (new version of the) manual
    - follow the naming pattern [*now* in use](https://github.com/nexusformat/definitions/issues/597) (year.month, the old style was major.minor)
    - `nexus-` + release name + yyyy-mm-dd + GitHub commit code + `.pdf`
    - example new way: `nexus-v2018.4-2018-04-30-abc1234.pdf`
    - example old way: `nexus-v3.2-2016-11-22-32b130a.pdf`
-2. Commit the PDF manual as-built into [legacy_docs](https://github.com/nexusformat/definitions/tree/master/legacy_docs)
-2. Add link in the release notes to the documentation PDF
-2. Update [CHANGES.rst](https://github.com/nexusformat/definitions/blob/master/CHANGES.rst)
-2. Announce the new release to the community via: `nexus@nexusformat.org`
+2. commit the PDF manual as-built into [legacy_docs](https://github.com/nexusformat/definitions/tree/master/legacy_docs)
+2. add link in the release notes to the documentation PDF
+2. update [CHANGES.rst](https://github.com/nexusformat/definitions/blob/master/CHANGES.rst)
+2. announce the new release to the community via: `nexus@nexusformat.org`
 2. close the milestone
 
 --------------
