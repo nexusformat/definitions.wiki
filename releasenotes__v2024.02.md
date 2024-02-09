@@ -1,6 +1,6 @@
 ## NXDL 2023.10
 
-* **date/time**: 2024-02-09 15:43:35.612345
+* **date/time**: 2024-02-09 17:04:29.275295
 * **release**: 
 * **documentation**: [PDF]()
 * **milestone**: [NXDL 2023.10](https://api.github.com/repos/nexusformat/definitions/milestones/15)
@@ -8,7 +8,7 @@
 section | quantity
 -----  |  -----
 [New Tags](#tags) | 1
-[Pull Requests](#pull-requests) | 68
+[Pull Requests](#pull-requests) | 67
 [Issues](#issues) | 34
 [Commits](#commits) | 413
 
@@ -22,69 +22,68 @@ tag | date | name
 
 pull request | date | state | title
 -----  |  -----  |  -----  |  -----
-[#942](https://github.com/nexusformat/definitions/pull/942) | 2024-02-07 | merged | NXdetector: Add virtual_pixel_correction_applied
-[#1035](https://github.com/nexusformat/definitions/pull/1035) | 2024-02-07 | merged | Flux changes for NXmx
-[#1041](https://github.com/nexusformat/definitions/pull/1041) | 2024-01-17 | closed | html artifact for easy documentation checking of pull requests
-[#1047](https://github.com/nexusformat/definitions/pull/1047) | 2024-01-17 | merged | NXdata errors on an axis, signal or auxiliary signal
-[#1145](https://github.com/nexusformat/definitions/pull/1145) | 2024-01-29 | merged | Add nexusformat examples
-[#1177](https://github.com/nexusformat/definitions/pull/1177) | 2024-01-08 | merged | Update NXDL version for 2022.07 release
-[#1178](https://github.com/nexusformat/definitions/pull/1178) | 2024-01-08 | merged | [releng] Update CHANGES with release v2022.07
-[#1179](https://github.com/nexusformat/definitions/pull/1179) | 2024-01-08 | merged | [releng] Publish manual for v2022.07 bugfix release
-[#1180](https://github.com/nexusformat/definitions/pull/1180) | 2024-01-17 | merged | Fix a few typos/grammatical issues
-[#1181](https://github.com/nexusformat/definitions/pull/1181) | 2024-02-07 | merged | Clarify pixel size in NXmx
-[#1182](https://github.com/nexusformat/definitions/pull/1182) | 2024-02-07 | merged | Add equipment_component to NXtransformations
-[#1183](https://github.com/nexusformat/definitions/pull/1183) | 2024-02-01 | merged | Allowing the recommended xml attribute for nexus attributes
-[#1188](https://github.com/nexusformat/definitions/pull/1188) | 2024-01-17 | merged | NXxpcs: clarify use of entry_identifier, entry_identifier_uuid, and scan_number
-[#1189](https://github.com/nexusformat/definitions/pull/1189) | 2024-01-17 | merged | Note more tools for HDF5 files
-[#1190](https://github.com/nexusformat/definitions/pull/1190) | 2024-02-05 | merged | 1170 nxxas documentation improvement
-[#1194](https://github.com/nexusformat/definitions/pull/1194) | 2024-01-17 | merged | NXsas: review minOccurs and group names
-[#1195](https://github.com/nexusformat/definitions/pull/1195) | 2024-01-17 | merged | add closing parenthesis in "suggested target" text
-[#1198](https://github.com/nexusformat/definitions/pull/1198) | 2024-01-17 | merged | update the change history
-[#1200](https://github.com/nexusformat/definitions/pull/1200) | 2024-01-17 | closed | publish the docs as-is
-[#1201](https://github.com/nexusformat/definitions/pull/1201) | 2024-01-17 | merged | Deploy by running CI manually
-[#1203](https://github.com/nexusformat/definitions/pull/1203) | 2024-01-17 | merged | repair broken URL under HDF5 File Tools
-[#1205](https://github.com/nexusformat/definitions/pull/1205) | 2024-01-17 | merged | NXxpcs: use a valid units type
-[#1206](https://github.com/nexusformat/definitions/pull/1206) | 2024-01-17 | merged | Remove obsolete index=0 usage
-[#1208](https://github.com/nexusformat/definitions/pull/1208) | 2024-02-08 | merged | fix reST syntax
-[#1210](https://github.com/nexusformat/definitions/pull/1210) | 2024-01-16 | merged | NXdata: @signal, @auxiliary_signals and @axes refer to direct NXdata children
-[#1213](https://github.com/nexusformat/definitions/pull/1213) | 2024-01-16 | merged | NXdata: improve documentation regarding axes
-[#1216](https://github.com/nexusformat/definitions/pull/1216) | 2024-02-07 | merged | Sync saturation and countrate to NXmx
-[#1238](https://github.com/nexusformat/definitions/pull/1238) | 2024-02-01 | closed | Dispersion Application Definition
-[#1246](https://github.com/nexusformat/definitions/pull/1246) | 2024-02-07 | merged | Allow dimensions in NXdata to be lists of strings
-[#1249](https://github.com/nexusformat/definitions/pull/1249) | 2024-02-01 | closed | Dispersive material html page
-[#1252](https://github.com/nexusformat/definitions/pull/1252) | 2024-02-07 | merged | Detector channels
-[#1256](https://github.com/nexusformat/definitions/pull/1256) | 2024-01-08 | merged | Add favicon to HTML pages of manual
-[#1262](https://github.com/nexusformat/definitions/pull/1262) | 2024-02-04 | closed | Add bit-depth-image
-[#1265](https://github.com/nexusformat/definitions/pull/1265) | 2023-07-20 | closed | Opt spec app defs and base classes
-[#1268](https://github.com/nexusformat/definitions/pull/1268) | 2024-01-31 | merged | "Electron Source" rather than "Electron Microscope"
+[#942](https://github.com/nexusformat/definitions/pull/942) | 2022-09-08 | merged | NXdetector: Add virtual_pixel_correction_applied
+[#1035](https://github.com/nexusformat/definitions/pull/1035) | 2022-09-15 | merged | Flux changes for NXmx
+[#1041](https://github.com/nexusformat/definitions/pull/1041) | 2023-11-21 | closed | html artifact for easy documentation checking of pull requests
+[#1047](https://github.com/nexusformat/definitions/pull/1047) | 2022-09-15 | merged | NXdata errors on an axis, signal or auxiliary signal
+[#1145](https://github.com/nexusformat/definitions/pull/1145) | 2022-09-19 | merged | Add nexusformat examples
+[#1178](https://github.com/nexusformat/definitions/pull/1178) | 2022-08-02 | merged | [releng] Update CHANGES with release v2022.07
+[#1179](https://github.com/nexusformat/definitions/pull/1179) | 2022-08-02 | merged | [releng] Publish manual for v2022.07 bugfix release
+[#1180](https://github.com/nexusformat/definitions/pull/1180) | 2022-10-03 | merged | Fix a few typos/grammatical issues
+[#1181](https://github.com/nexusformat/definitions/pull/1181) | 2022-08-25 | merged | Clarify pixel size in NXmx
+[#1182](https://github.com/nexusformat/definitions/pull/1182) | 2022-08-25 | merged | Add equipment_component to NXtransformations
+[#1183](https://github.com/nexusformat/definitions/pull/1183) | 2022-09-16 | merged | Allowing the recommended xml attribute for nexus attributes
+[#1188](https://github.com/nexusformat/definitions/pull/1188) | 2022-09-15 | merged | NXxpcs: clarify use of entry_identifier, entry_identifier_uuid, and scan_number
+[#1189](https://github.com/nexusformat/definitions/pull/1189) | 2022-09-15 | merged | Note more tools for HDF5 files
+[#1190](https://github.com/nexusformat/definitions/pull/1190) | 2022-09-15 | merged | 1170 nxxas documentation improvement
+[#1194](https://github.com/nexusformat/definitions/pull/1194) | 2022-09-16 | merged | NXsas: review minOccurs and group names
+[#1195](https://github.com/nexusformat/definitions/pull/1195) | 2022-09-15 | merged | add closing parenthesis in "suggested target" text
+[#1198](https://github.com/nexusformat/definitions/pull/1198) | 2022-09-17 | merged | update the change history
+[#1200](https://github.com/nexusformat/definitions/pull/1200) | 2022-09-21 | closed | publish the docs as-is
+[#1201](https://github.com/nexusformat/definitions/pull/1201) | 2022-09-21 | merged | Deploy by running CI manually
+[#1203](https://github.com/nexusformat/definitions/pull/1203) | 2022-09-21 | merged | repair broken URL under HDF5 File Tools
+[#1205](https://github.com/nexusformat/definitions/pull/1205) | 2022-09-28 | merged | NXxpcs: use a valid units type
+[#1206](https://github.com/nexusformat/definitions/pull/1206) | 2022-10-03 | merged | Remove obsolete index=0 usage
+[#1208](https://github.com/nexusformat/definitions/pull/1208) | 2022-10-10 | merged | fix reST syntax
+[#1210](https://github.com/nexusformat/definitions/pull/1210) | 2022-10-10 | merged | NXdata: @signal, @auxiliary_signals and @axes refer to direct NXdata children
+[#1213](https://github.com/nexusformat/definitions/pull/1213) | 2023-11-03 | merged | NXdata: improve documentation regarding axes
+[#1216](https://github.com/nexusformat/definitions/pull/1216) | 2022-10-28 | merged | Sync saturation and countrate to NXmx
+[#1238](https://github.com/nexusformat/definitions/pull/1238) | 2023-01-24 | closed | Dispersion Application Definition
+[#1246](https://github.com/nexusformat/definitions/pull/1246) | 2023-12-20 | merged | Allow dimensions in NXdata to be lists of strings
+[#1249](https://github.com/nexusformat/definitions/pull/1249) | 2023-03-16 | closed | Dispersive material html page
+[#1252](https://github.com/nexusformat/definitions/pull/1252) | 2023-12-20 | merged | Detector channels
+[#1256](https://github.com/nexusformat/definitions/pull/1256) | 2023-06-21 | merged | Add favicon to HTML pages of manual
+[#1262](https://github.com/nexusformat/definitions/pull/1262) | 2023-06-19 | closed | Add bit-depth-image
+[#1265](https://github.com/nexusformat/definitions/pull/1265) | 2023-05-30 | closed | Opt spec app defs and base classes
+[#1268](https://github.com/nexusformat/definitions/pull/1268) | 2023-06-01 | merged | "Electron Source" rather than "Electron Microscope"
 [#1271](https://github.com/nexusformat/definitions/pull/1271) | 2024-01-19 | merged | Fairmat 2023
-[#1272](https://github.com/nexusformat/definitions/pull/1272) | 2024-02-08 | closed | adding links to first references of the vocabulary items
-[#1273](https://github.com/nexusformat/definitions/pull/1273) | 2024-01-08 | merged | Update python versions for #1259
-[#1276](https://github.com/nexusformat/definitions/pull/1276) | 2024-02-01 | merged | Adds pyproject
-[#1277](https://github.com/nexusformat/definitions/pull/1277) | 2024-01-08 | merged | Add workflow step to CI to publish HTML version of the Impatient Guide (fixes #1257)
-[#1282](https://github.com/nexusformat/definitions/pull/1282) | 2024-02-08 | closed | Nyaml
-[#1283](https://github.com/nexusformat/definitions/pull/1283) | 2023-12-19 | merged | NXbeam: clarify how beams can be in either sample or instrument groups
-[#1285](https://github.com/nexusformat/definitions/pull/1285) | 2024-02-08 | merged | Update documentation for incident_wavelength_spectrum
-[#1289](https://github.com/nexusformat/definitions/pull/1289) | 2024-01-16 | merged | XML errors: make file and line more clear
-[#1290](https://github.com/nexusformat/definitions/pull/1290) | 2024-01-08 | merged | Fix NXbeam reference
-[#1292](https://github.com/nexusformat/definitions/pull/1292) | 2024-01-16 | merged | the value of a directional NXtransformations field is ignored
-[#1294](https://github.com/nexusformat/definitions/pull/1294) | 2024-01-08 | merged | Fix deployment in CI
-[#1298](https://github.com/nexusformat/definitions/pull/1298) | 2024-01-08 | merged | Link to NAPI manual directly
+[#1272](https://github.com/nexusformat/definitions/pull/1272) | 2023-10-19 | closed | adding links to first references of the vocabulary items
+[#1273](https://github.com/nexusformat/definitions/pull/1273) | 2023-06-15 | merged | Update python versions for #1259
+[#1276](https://github.com/nexusformat/definitions/pull/1276) | 2023-06-16 | merged | Adds pyproject
+[#1277](https://github.com/nexusformat/definitions/pull/1277) | 2023-06-20 | merged | Add workflow step to CI to publish HTML version of the Impatient Guide (fixes #1257)
+[#1282](https://github.com/nexusformat/definitions/pull/1282) | 2023-07-18 | closed | Nyaml
+[#1283](https://github.com/nexusformat/definitions/pull/1283) | 2023-06-21 | merged | NXbeam: clarify how beams can be in either sample or instrument groups
+[#1285](https://github.com/nexusformat/definitions/pull/1285) | 2023-06-20 | merged | Update documentation for incident_wavelength_spectrum
+[#1289](https://github.com/nexusformat/definitions/pull/1289) | 2023-06-21 | merged | XML errors: make file and line more clear
+[#1290](https://github.com/nexusformat/definitions/pull/1290) | 2023-06-21 | merged | Fix NXbeam reference
+[#1292](https://github.com/nexusformat/definitions/pull/1292) | 2023-09-12 | merged | the value of a directional NXtransformations field is ignored
+[#1294](https://github.com/nexusformat/definitions/pull/1294) | 2023-06-21 | merged | Fix deployment in CI
+[#1298](https://github.com/nexusformat/definitions/pull/1298) | 2023-06-21 | merged | Link to NAPI manual directly
 [#1299](https://github.com/nexusformat/definitions/pull/1299) | 2023-06-26 | merged | add ability to add contributor information to html pages (#1254)
-[#1300](https://github.com/nexusformat/definitions/pull/1300) | 2024-01-08 | merged | Upload artifact
-[#1304](https://github.com/nexusformat/definitions/pull/1304) | 2024-01-08 | merged | Add missing anchor closing tag to contributor
-[#1305](https://github.com/nexusformat/definitions/pull/1305) | 2024-02-01 | merged | Fixes automatic versioning
-[#1307](https://github.com/nexusformat/definitions/pull/1307) | 2024-02-08 | closed | Fix doc
-[#1309](https://github.com/nexusformat/definitions/pull/1309) | 2024-02-01 | closed | Add bias to mpes
-[#1312](https://github.com/nexusformat/definitions/pull/1312) | 2024-02-07 | merged | NXmx: make countrate_correction_lookup_table optional
+[#1300](https://github.com/nexusformat/definitions/pull/1300) | 2023-06-26 | merged | Upload artifact
+[#1304](https://github.com/nexusformat/definitions/pull/1304) | 2023-09-11 | merged | Add missing anchor closing tag to contributor
+[#1305](https://github.com/nexusformat/definitions/pull/1305) | 2023-07-18 | merged | Fixes automatic versioning
+[#1307](https://github.com/nexusformat/definitions/pull/1307) | 2023-08-30 | closed | Fix doc
+[#1309](https://github.com/nexusformat/definitions/pull/1309) | 2023-09-05 | closed | Add bias to mpes
+[#1312](https://github.com/nexusformat/definitions/pull/1312) | 2023-09-20 | merged | NXmx: make countrate_correction_lookup_table optional
 [#1316](https://github.com/nexusformat/definitions/pull/1316) | 2024-02-08 | merged | Adds setup python step in CI/CD
-[#1321](https://github.com/nexusformat/definitions/pull/1321) | 2024-02-01 | closed | Fix NXroot nxdl
-[#1322](https://github.com/nexusformat/definitions/pull/1322) | 2024-01-15 | closed | 115 nyaml2nxdl xref edge cases
-[#1323](https://github.com/nexusformat/definitions/pull/1323) | 2024-02-08 | closed | Update checkout action to v4
-[#1333](https://github.com/nexusformat/definitions/pull/1333) | 2024-02-07 | closed | Rewrite the NXdata scaling_factor and offset fields
-[#1334](https://github.com/nexusformat/definitions/pull/1334) | 2023-12-22 | merged | update GHA checkout to current version
-[#1336](https://github.com/nexusformat/definitions/pull/1336) | 2024-02-01 | merged | Adds makefile refinements and nyaml as dependency
-[#1337](https://github.com/nexusformat/definitions/pull/1337) | 2024-02-08 | merged | adding links to first references of the vocabulary items and support for collapsing doc strings
+[#1321](https://github.com/nexusformat/definitions/pull/1321) | 2023-11-07 | closed | Fix NXroot nxdl
+[#1322](https://github.com/nexusformat/definitions/pull/1322) | 2023-11-13 | closed | 115 nyaml2nxdl xref edge cases
+[#1323](https://github.com/nexusformat/definitions/pull/1323) | 2023-12-04 | closed | Update checkout action to v4
+[#1333](https://github.com/nexusformat/definitions/pull/1333) | 2024-02-06 | closed | Rewrite the NXdata scaling_factor and offset fields
+[#1334](https://github.com/nexusformat/definitions/pull/1334) | 2023-12-01 | merged | update GHA checkout to current version
+[#1336](https://github.com/nexusformat/definitions/pull/1336) | 2024-01-17 | merged | Adds makefile refinements and nyaml as dependency
+[#1337](https://github.com/nexusformat/definitions/pull/1337) | 2024-01-17 | merged | adding links to first references of the vocabulary items and support for collapsing doc strings
 [#1339](https://github.com/nexusformat/definitions/pull/1339) | 2024-01-17 | merged | DOC typo NXaperture
 [#1341](https://github.com/nexusformat/definitions/pull/1341) | 2024-02-08 | merged | Fix documentation of NXaperture
 [#1344](https://github.com/nexusformat/definitions/pull/1344) | 2024-02-08 | merged | new black version
