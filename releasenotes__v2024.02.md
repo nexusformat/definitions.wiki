@@ -1,8 +1,8 @@
 ## NXDL 2023.10
 
 * **date/time**: 2024-02-09 17:04:29.275295
-* **release**: 
-* **documentation**: [PDF]()
+* **release**: [v2024.02](https://github.com/nexusformat/definitions/releases/tag/v2024.02)
+* **documentation**: [PDF](https://github.com/nexusformat/definitions/blob/master/legacy_docs/nexus-v2024.02-2024-02-09-54df1c1.pdf)
 * **milestone**: [NXDL 2023.10](https://api.github.com/repos/nexusformat/definitions/milestones/15)
 
 section | quantity
