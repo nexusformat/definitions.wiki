@@ -1,6 +1,6 @@
 ## NXDL 2023.10
 
-* **date/time**: 2024-02-09 09:31:51.739499
+* **date/time**: 2024-02-09 15:43:35.612345
 * **release**: 
 * **documentation**: [PDF]()
 * **milestone**: [NXDL 2023.10](https://api.github.com/repos/nexusformat/definitions/milestones/15)
@@ -8,15 +8,15 @@
 section | quantity
 -----  |  -----
 [New Tags](#tags) | 1
-[Pull Requests](#pull-requests) | 66
+[Pull Requests](#pull-requests) | 68
 [Issues](#issues) | 34
-[Commits](#commits) | 411
+[Commits](#commits) | 413
 
 ### Tags
 
 tag | date | name
 -----  |  -----  |  -----
-[2af1a59](https://github.com/nexusformat/definitions/commit/2af1a592c686d5cb95c50ae605b27f97e206d797) | 2024-02-08 | v2024.02
+[54df1c1](https://github.com/nexusformat/definitions/commit/54df1c122702f40d79396ce25367557d81814f8e) | 2024-02-09 | v2024.02
 
 ### Pull Requests
 
@@ -88,6 +88,8 @@ pull request | date | state | title
 [#1339](https://github.com/nexusformat/definitions/pull/1339) | 2024-01-17 | merged | DOC typo NXaperture
 [#1341](https://github.com/nexusformat/definitions/pull/1341) | 2024-02-08 | merged | Fix documentation of NXaperture
 [#1344](https://github.com/nexusformat/definitions/pull/1344) | 2024-02-08 | merged | new black version
+[#1345](https://github.com/nexusformat/definitions/pull/1345) | 2024-02-09 | merged | Fix timestamp parsing from updated pygithub to 2.1.0+
+[#1346](https://github.com/nexusformat/definitions/pull/1346) | 2024-02-09 | merged | Update NXDL version for release
 
 ### Issues
 
@@ -542,4 +544,6 @@ commit | date | message
 [d73be60](https://github.com/nexusformat/definitions/commit/d73be6075d1fdeb0dc3f361d534afc27289c1b8d) | 2024-01-19 | Merge pull request #1271 from FAIRmat-NFDI/fairmat_2023
 [9d4c4da](https://github.com/nexusformat/definitions/commit/9d4c4da02d3b4761b8b0eaa2427a7bd7dac18874) | 2024-02-08 | Updates CI/CD to setup python
 [14804e0](https://github.com/nexusformat/definitions/commit/14804e0aaacab39205ec3e9da4afe1d3a8dab22e) | 2024-02-08 | new black version
-[2af1a59](https://github.com/nexusformat/definitions/commit/2af1a592c686d5cb95c50ae605b27f97e206d797) | 2024-02-08 | Update NXDL version for release candidate
+[8f5c7e8](https://github.com/nexusformat/definitions/commit/8f5c7e8b5b79aae08143549b21e78cc1dda2e56f) | 2024-02-08 | Fix documentation of NXaperature (#1341)
+[2b59fda](https://github.com/nexusformat/definitions/commit/2b59fda4e852ee07e9feba36bf966e38daf236dd) | 2024-02-09 | Fix timestamp parsing from updated pygithub to 2.1.0+
+[54df1c1](https://github.com/nexusformat/definitions/commit/54df1c122702f40d79396ce25367557d81814f8e) | 2024-02-09 | Update NXDL version for release
