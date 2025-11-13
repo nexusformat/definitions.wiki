@@ -1,7 +1,7 @@
 ## NXDL 2025
 
 * **date/time**: 2025-11-13 15:44:40.543121
-* **release**: 
+* **release**: [v2025.11](https://github.com/nexusformat/definitions/releases/tag/v2025.11)
 * **documentation**: [PDF](https://github.com/nexusformat/definitions/blob/main/legacy_docs/nexus-v2025.11-2025-11-13-a33683c.pdf)
 * **milestone**: [NXDL 2025](https://api.github.com/repos/nexusformat/definitions/milestones/13)
 
