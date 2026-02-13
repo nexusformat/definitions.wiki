@@ -2,7 +2,8 @@
 
 (starting from v3.3)
 
-* next release expected 2026
+* next release expected late 2026
+* release [v2026.01](https://github.com/nexusformat/definitions/wiki/releasenotes__v2026.01)
 * release [v2025.11](https://github.com/nexusformat/definitions/wiki/releasenotes__v2025.11)
 * release [v2024.02](https://github.com/nexusformat/definitions/wiki/releasenotes__v2024.02)
 * release [v2022.07](https://github.com/nexusformat/definitions/wiki/releasenotes__v2022.07)
