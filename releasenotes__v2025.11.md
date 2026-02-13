@@ -1,4 +1,4 @@
-## NXDL 2025
+## NXDL 2025.11
 
 * **date/time**: 2025-11-13 15:44:40.543121
 * **release**: [v2025.11](https://github.com/nexusformat/definitions/releases/tag/v2025.11)
