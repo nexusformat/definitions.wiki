@@ -28,6 +28,7 @@ release notes ([example](https://github.com/nexusformat/definitions/wiki/release
 2. change the version in the `NXDL_VERSION` file (such as `v2018.4`)
 2. commit the changes into the repository and note the GitHub commit code (SHA)
 2. create a tag from that commit using the same version string (such as `v2018.4`)
+2. run the [CI workflow](https://github.com/nexusformat/definitions/actions/workflows/ci.yaml) to build the documentation from this tag and select to deploy and upload (wait for it to succeed)
 2. create a release from that tag using the same version string (such as `v2018.4`) - Very important not to use whitespace in the tag or release name!
 2. generate new wiki page for the release notes
    - use `utils/create_release_notes.py` script
